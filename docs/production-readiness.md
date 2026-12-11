@@ -6,13 +6,13 @@
 
 | Feature | Status | Evidence / remaining gate |
 | --- | --- | --- |
-| ESP32-C6 firmware starter | Implemented | C application is in `firmware/main/`. Full ESP-IDF target build is still unverified. |
+| ESP32-C6 firmware starter | Implemented; target build verified | GitHub Actions built the default ESP32-C6 firmware configuration with ESP-IDF 6.1.1 on commit `49d12dc`. This is a compile check, not a device test. |
 | Radar UART communication | Implemented in source | UART1, 256000 baud, GPIO4/GPIO5. Physical signal levels and framing are unverified. |
 | Basic radar parser | Implemented and host-tested | `firmware/tests/run_host_tests.sh` passes with ASan/UBSan. |
 | Presence-based ON/OFF logic | Implemented and host-tested | Modes 1-3 request ON; stale/clear presence requests OFF after 30 seconds. |
-| Wi-Fi connection and reconnect | Implemented in source | IP-loss/reconnect path exists. Requires target build and router-failure testing. |
+| Wi-Fi connection and reconnect | Implemented in source | IP-loss/reconnect path compiles. Router and device failure tests remain. |
 | HTTP status endpoint | Implemented with bearer token | A token is required when Wi-Fi starts. Endpoint is HTTP and must remain on an access-controlled LAN. |
-| Webhook communication | HTTPS-only in source | Root CA verification, SNTP time sync, retry backoff, and reconnect resync are configured. Requires target build and a real HTTPS endpoint test. |
+| Webhook communication | HTTPS-only in source; target build verified | Root CA verification, SNTP time sync, retry backoff, and reconnect resync compile. A real HTTPS endpoint test remains. |
 | KiCad schematic | Available | ERC has not been run. |
 | PCB component placement | Available | Placement and footprints are in the KiCad source. |
 | Complete PCB routing | Incomplete | Static scan of the current KiCad PCB source found zero track-segment records; the board still needs routing. |
@@ -32,7 +32,7 @@
 
 ## Phase 3 — Firmware verification
 
-**Status: host logic tests pass; target build and device tests pending.** The repeatable host suite covers parser recovery, presence policy, reconnect resynchronization, and bearer-token matching. Webhook delivery rejects plain HTTP URLs, enables CA-bundle verification, waits for SNTP time, retries with bounded backoff, and resends desired state after reconnect. Before production use, build with the current stable ESP-IDF 6.1.1, test failure and recovery paths on-device, confirm HTTPS certificate and clock behavior, and review memory/stack use. The status endpoint uses HTTP; keep it on a trusted LAN or place a TLS proxy in front of it.
+**Status: host logic tests and CI target build pass; device tests pending.** The repeatable host suite covers parser recovery, presence policy, reconnect resynchronization, and bearer-token matching. GitHub Actions passed the default ESP32-C6 build with ESP-IDF 6.1.1 on commit `49d12dc`; the output image was 0x32640 bytes in a 1 MiB app partition. Webhook delivery rejects plain HTTP URLs, enables CA-bundle verification, waits for SNTP time, retries with bounded backoff, and resends desired state after reconnect. Before production use, test failure and recovery paths on-device, confirm HTTPS certificate and clock behavior, and review memory/stack use. The status endpoint uses HTTP; keep it on a trusted LAN or place a TLS proxy in front of it.
 
 ## Phase 4 — Hardware validation
 
