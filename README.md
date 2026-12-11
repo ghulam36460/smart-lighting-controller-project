@@ -34,15 +34,5 @@ See [`docs/firmware-starter.md`](docs/firmware-starter.md) for the pin map, conf
 
 This is an unverified prototype design. Do not connect it to mains. Follow the isolated, current-limited low-voltage bring-up steps in [`docs/selv-board-bring-up-plan.md`](docs/selv-board-bring-up-plan.md). The assessment documents unresolved power, regulator, and radar logic-level issues; no hardware validation or mains safety approval is claimed.
 
-## Upload to GitHub
-
-Create an empty repository on GitHub, then run these commands from this folder (replace the URL with your repository URL):
-
-```sh
-git add .
-git commit -m "Add smart lighting controller project"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
 
 Build output, local ESP-IDF configuration, and KiCad session files are excluded by `.gitignore` files. No license has been selected for this project yet.
