@@ -6,7 +6,7 @@ Adapted from §7.7 of Smart Lighting PCB Complete Report. The original C alterna
 
 - USB Serial/JTAG: D− GPIO12, D+ GPIO13 (dedicated controller; not application GPIO).
 - BOOT: GPIO9 active low at reset; RESET: EN active low.
-- Radar UART1: ESP TX GPIO4 → radar RX, ESP RX GPIO5 ← radar TX through the schematic divider. 256000 baud, 8-N-1, no flow control. GPIO6 is connected to radar OUT but unused. The parser accepts basic/normal reports, not engineering mode.
+- Radar UART1: ESP TX GPIO4 → radar RX, ESP RX GPIO5 ← radar TX through a 1 kΩ series resistor. The optional 2 kΩ shunt is marked DNP because the selected LD2410C interface is treated as 3.3 V logic. Verify the exact module variant’s levels and power-off behavior on hardware. UART is 256000 baud, 8-N-1, no flow control. GPIO6 is connected to radar OUT but unused. The parser accepts basic/normal reports, not engineering mode.
 - No on-board load is switched. The LED is a power indicator. USB VBUS does not power the board. Keep mains disconnected for all firmware work; use only verified isolated low-voltage board power.
 
 ## Build, configure and flash

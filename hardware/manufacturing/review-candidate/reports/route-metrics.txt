@@ -1,0 +1,18 @@
+KiCad PCB route metrics
+Source: hardware/kicad/Layout/Layout.kicad_pcb
+Board outline: 160.05 x 100.05 mm
+Board thickness: 1.60 mm
+Track objects: 190; vias: 23
+
+Net | total routed track length (mm) | vias | copper layers
+--- | ---: | ---: | ---
+USB_D_P | 24.67 | 0 | Top Copper 24.67
+USB_D_N | 27.65 | 2 | Bottom Copper 19.39, Top Copper 8.27
+5V | 172.50 | 2 | Bottom Copper 131.66, Top Copper 40.84
+GND | 67.66 | 5 | Top Copper 67.66
+3V3 | 88.81 | 3 | Bottom Copper 49.59, Top Copper 39.21
+RADAR_RX_ESP_TX | 21.18 | 1 | Bottom Copper 17.08, Top Copper 4.09
+RADAR_TX_ESP_RX | 6.14 | 0 | Top Copper 6.14
+
+USB pair length difference: 2.98 mm.
+This is a screening metric only. It does not measure differential impedance or prove USB compliance.

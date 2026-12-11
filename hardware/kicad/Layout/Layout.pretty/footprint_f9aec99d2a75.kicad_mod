@@ -148,15 +148,7 @@
         )
       )
     )
-    (fp_text reference "LED1" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "LTST-C170KGKT" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -166,90 +158,19 @@
         )
       )
     )
-    (fp_text user "LED1"
-      (at 0.0799999999999983 -2.148520209047742 0)
-      (layer F.SilkS)
-      (uuid b5a16ad7-3591-4fe0-bcc2-7f54d5f8b5f6__16734233-06fa-3171-1357-327a16f304b3.shapes_60913b4d51d8c6de85650761460959a9)
-      (effects
-        (font
-          (face "Roboto")
-          (size 1.2549002854890903 1.2549002854890903)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start -1 -0.625)
-      (end 1 -0.625)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 1 -0.625)
-      (end 1 0.625)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 1 0.625)
-      (end -1 0.625)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -1 0.625)
-      (end -1 -0.625)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -1 -0.20800000000000018)
-      (end -0.5830000000000126 -0.625)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -1.8500000000000085 -1.1500000000000004)
-      (end 1.8499999999999943 -1.1500000000000004)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start 1.8499999999999943 -1.1500000000000004)
-      (end 1.8499999999999943 1.1500000000000004)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start 1.8499999999999943 1.1500000000000004)
-      (end -1.8500000000000085 1.1500000000000004)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start -1.8500000000000085 1.1500000000000004)
-      (end -1.8500000000000085 -1.1500000000000004)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start 0.8999999999999915 -1.0500000000000007)
-      (end -1.75 -1.0500000000000007)
-      (layer F.SilkS)
-      (width 0.2)
-    )
-    (fp_line
-      (start -1.75 -1.0500000000000007)
-      (end -1.75 1.0500000000000007)
-      (layer F.SilkS)
-      (width 0.2)
-    )
-    (fp_line
-      (start -1.75 1.0500000000000007)
-      (end 0.8999999999999915 1.0500000000000007)
-      (layer F.SilkS)
-      (width 0.2)
-    )
+
+
+
+
+
+
+
+
+
+
+
+
+
     (pad 1 smd rect
       (at -0.9000000000000057 0 0)
       (size 1 1.4)

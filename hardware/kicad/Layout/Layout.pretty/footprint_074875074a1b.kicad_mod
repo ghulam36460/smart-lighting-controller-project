@@ -148,15 +148,7 @@
         )
       )
     )
-    (fp_text reference "U_RADAR" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "HLK-LD2410C-P" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -166,43 +158,11 @@
         )
       )
     )
-    (fp_text user "U_RADAR"
-      (at -0.9247000000000014 -3.458676542557278 0)
-      (layer F.SilkS)
-      (uuid e3495b7f-d468-44f7-8d02-1b7c8420ff1d__35538411-0837-499f-a894-f14f19fec686)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-        (justify left)
-      )
-    )
-    (fp_line
-      (start -11 13.46)
-      (end 10.999999999999993 13.46)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start 10.999999999999993 -2.5400000000000134)
-      (end -11 -2.5400000000000134)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start -11 -2.5400000000000134)
-      (end -11 13.46)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start 10.999999999999993 13.46)
-      (end 10.999999999999993 -2.5400000000000134)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
+
+
+
+
+
     (pad VCC thru_hole circle
       (at 5.079999999999998 0 0)
       (size 2 2)

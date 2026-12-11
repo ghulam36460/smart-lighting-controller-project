@@ -181,15 +181,7 @@
         )
       )
     )
-    (fp_text reference "C_MCU_HF" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "100nF" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -199,42 +191,10 @@
         )
       )
     )
-    (fp_text user "100nF"
-      (at -0.000009513773547315282 -1.295023457407775 90.00021045914974)
-      (layer F.SilkS)
-      (uuid 027d12ab-21c3-4205-a43c-3135ff4fe889__400f1db7-c03a-a15d-513d-e6da15e7a2f9.shapes_16a8d23dd47848ab995b69bc05c9ac4b)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_text user "C_MCU_HF"
-      (at 0.000007529898137836791 1.0249765425296113 90.00021045914974)
-      (layer F.SilkS)
-      (uuid 027d12ab-21c3-4205-a43c-3135ff4fe889__400f1db7-c03a-a15d-513d-e6da15e7a2f9.shapes_7ca8db3eb5db57f8ac3bb1ca5b5c53ab)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start 0.10780264470476711 0.3599992080472617)
-      (end -0.10779735528940772 0.3600007919333052)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start 0.10779735528941482 -0.3600007919333052)
-      (end -0.10780264470476 -0.3599992080472688)
-      (layer F.SilkS)
-      (width 0.12)
-    )
+
+
+
+
     (pad 1 smd roundrect
       (at 0.47999999998704934 -0.0000035262768991512316 90)
       (size 0.56 0.62)

@@ -1,43 +1,63 @@
 # Production Readiness
 
-**Release status: not production-ready. Do not connect this prototype to mains or treat its light state as confirmed physical feedback.** A production release requires completed design checks, a fabricated board, lab results, and an electrical safety review.
+**Release state: engineering prototype; not approved for manufacture or mains connection.** Local source checks are documented here. They are not a safety certification, manufacturing approval, or device validation.
 
-## Feature status
+## Verified work
 
-| Feature | Status | Evidence / remaining gate |
+| Area | Current result | Evidence and limit |
 | --- | --- | --- |
-| ESP32-C6 firmware starter | Implemented; target build verified | GitHub Actions built the default ESP32-C6 firmware configuration with ESP-IDF 6.1.1 on commit `49d12dc`. This is a compile check, not a device test. |
-| Radar UART communication | Implemented in source | UART1, 256000 baud, GPIO4/GPIO5. Physical signal levels and framing are unverified. |
-| Basic radar parser | Implemented and host-tested | `firmware/tests/run_host_tests.sh` passes with ASan/UBSan. |
-| Presence-based ON/OFF logic | Implemented and host-tested | Modes 1-3 request ON; stale/clear presence requests OFF after 30 seconds. |
-| Wi-Fi connection and reconnect | Implemented in source | IP-loss/reconnect path compiles. Router and device failure tests remain. |
-| HTTP status endpoint | Implemented with bearer token | A token is required when Wi-Fi starts. Endpoint is HTTP and must remain on an access-controlled LAN. |
-| Webhook communication | HTTPS-only in source; target build verified | Root CA verification, SNTP time sync, retry backoff, and reconnect resync compile. A real HTTPS endpoint test remains. |
-| KiCad schematic | Available | ERC has not been run. |
-| PCB component placement | Available | Placement and footprints are in the KiCad source. |
-| Complete PCB routing | Incomplete | Static scan of the current KiCad PCB source found zero track-segment records; the board still needs routing. |
-| ERC and DRC | Not verified | KiCad CLI is not installed in this environment. Run both in KiCad after routing. |
-| Ground/power routing and antenna keepout | Not verified | Requires a completed routed board and rule-based review. |
-| Hardware testing | Not verified | No fabricated board or bench measurements are available. |
-| Actual light control | Not verified | Firmware only calls an external webhook; successful HTTP delivery is not proof the light changed. |
-| Native Zigbee, Bluetooth provisioning, dimming/RGB, direct relay/triac, OTA | Not implemented | These remain outside the current firmware. |
+| ESP32-C6 firmware | Firmware starter is implemented; clean ESP-IDF v6.1.1 ESP32-C6 target build passes. | Host tests cover radar parsing, presence policy, delivery retry/reconnect, and status-token authorization. Image size is 0x32640 bytes with 80% of the 1 MiB app partition free. A successful compile does not prove device behavior. |
+| Radar UART parser | Implemented and host-tested. | LD2410C normal reports at 256000 baud, 8-N-1. The physical UART levels, wiring, and sensor timing are unverified. |
+| Presence policy | Implemented and host-tested. | Presence requests ON; OFF is requested after 30 seconds without presence. Staleness is tracked separately. |
+| Network delivery | Implemented in source. | HTTPS webhook with CA verification, time synchronization, retries, and reconnect resync. A real endpoint and lamp response have not been tested. |
+| KiCad schematic | ERC completed with KiCad 10.0.8. | Zero ERC errors; 152 warnings remain: 141 `endpoint_off_grid` and 11 `unconnected_wire_endpoint` messages. Inspect the full report and schematic before release. |
+| KiCad PCB | Four-layer board routing is complete. | KiCad 10.0.8 DRC reports zero violations, zero unconnected pads, and zero footprint/schematic parity errors. This is a geometric/electrical CAD check, not a design or safety sign-off. |
+| Manufacturing package | Generated from the current KiCad source. | [`hardware/manufacturing/review-candidate/`](../hardware/manufacturing/review-candidate/) contains Gerbers, drill files, populated/all BOMs, placement data, drawings, STEP, reports, and checksums. It is marked review candidate and must not be sent for production. |
+| Physical hardware | Not verified. | No fabricated assembly, bench measurements, RF range tests, or light automation tests are recorded. |
 
-## Phase 1 — PCB completion
+## Current hardware baseline
 
-**Status: routing and design-rule checks are outstanding.** Complete routing in KiCad or a compatible EDA workflow. Then run and resolve ERC and DRC, check copper clearances on every layer, verify return paths and power widths, and confirm the ESP32-C6 antenna keepout against the module and board guidance. The ODB++ export and rendered drawings are not substitutes for a clean DRC report. Generate fresh fabrication and assembly outputs only from the reviewed final board.
+- Four copper layers, nominal 1.6 mm board thickness, approximately 160 × 100 mm board outline. Confirm the final laminate, copper, dielectric spacing, and thickness with the selected fabricator before impedance or safety calculations.
+- `PS1`: Mean Well IRM-10-5 isolated 5 V, 2 A AC/DC module. `U1`: TRACO TSR 2-2433 3.3 V, 2 A non-isolated buck regulator. The regulator datasheet specifies 4.75 V minimum input, so the 5 V source tolerance, ripple, startup, and load transients leave limited margin that must be measured. See the [IRM-10 data](https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF) and [TSR 2-2433 data](https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf).
+- `U2`: ESP32-C6-WROOM-1-N4. Its antenna region and enclosure clearance still need review against Espressif’s [ESP32-C6 layout guide](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html).
+- `U3`: HLK-LD2410C presence radar. Its TX is treated as 3.3 V logic. `R7` is the 1 kΩ series resistor; `R6` is a 2 kΩ shunt marked DNP.
+- `J2`: GCT USB4105-GF-A USB-C connector. USB VBUS is not used as a board power input. The USB pair still needs impedance and length review against the [Espressif USB guidance](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html#usb).
+- AC-side components include `J1`, `F1`, `MOV1`, `C3`, and `PS1`. Component ratings, fuse coordination, isolation, clearances, enclosure, and applicable product standards have not been independently reviewed.
+- There is no relay, triac, SSR, or other direct load switching. Software delivery success is not evidence that a light actually changed state.
 
-## Phase 2 — Power and interface engineering
+## PCB work and remaining layout review
 
-**Status: unresolved electrical design issues.** The existing assessment identifies that the 600 mA 5 V module allocation does not cover the combined conservative ESP32 and radar allocations, the AMS1117 may dissipate excessive heat under Wi-Fi load, and the radar TX divider predicts about 2.20 V at ESP32 RX versus the documented 2.475 V high-level threshold. Verify exact installed parts and module variant, select and calculate replacements, update the schematic and PCB, then repeat power, logic-level, and thermal analysis. USB/external power separation and primary-to-secondary insulation still require review and measurement. No mains testing is supported by the current project evidence.
+Routing uses F.Cu and B.Cu for signals and keeps In1.Cu/In2.Cu as ground planes. The route was generated with a KiCad-compatible autorouter and imported back into KiCad; the [FreeRouting project](https://github.com/freerouting/freerouting/releases) itself advises users to verify imported routing in the originating EDA tool. KiCad DRC and parity checks now pass.
 
-## Phase 3 — Firmware verification
+The USB pair is not signed off. The current route metrics are approximately 24.67 mm for D+ and 27.65 mm for D−, a 2.98 mm difference; D− has two layer transitions while D+ has none. No field-solver calculation or impedance coupon has been run. Espressif calls for a 90 Ω ±10% differential pair, equal routing lengths, and as few transitions as possible. Select a fabricator stack-up, calculate the trace geometry, then re-route or tune and measure as required.
 
-**Status: host logic tests and CI target build pass; device tests pending.** The repeatable host suite covers parser recovery, presence policy, reconnect resynchronization, and bearer-token matching. GitHub Actions passed the default ESP32-C6 build with ESP-IDF 6.1.1 on commit `49d12dc`; the output image was 0x32640 bytes in a 1 MiB app partition. Webhook delivery rejects plain HTTP URLs, enables CA-bundle verification, waits for SNTP time, retries with bounded backoff, and resends desired state after reconnect. Before production use, test failure and recovery paths on-device, confirm HTTPS certificate and clock behavior, and review memory/stack use. The status endpoint uses HTTP; keep it on a trusted LAN or place a TLS proxy in front of it.
+The current board rule area does not establish the recommended 15 mm antenna clearance in the finished enclosure. Review the module antenna edge, all copper and components, nearby USB/UART, mounting hardware, plastics, and final enclosure; then test throughput and range in the assembled product. Change the outline or enclosure if the required clearance cannot be met.
 
-## Phase 4 — Hardware validation
+The board uses nominal 1.6 mm stackup values, but the final manufacturer dielectric and copper schedule is not selected. Confirm it before using controlled-impedance claims or final Gerbers. Inspect the full copper, silkscreen, drill, soldermask, solder-paste, and assembly drawings in a separate engineering review.
 
-**Status: not started; requires fabricated hardware and lab equipment.** Follow the staged low-voltage plan in [`selv-board-bring-up-plan.md`](selv-board-bring-up-plan.md): power rails and reset, USB/boot behavior, radar UART and presence, load transients, and thermal checks. Test the HTTPS endpoint with an idempotent set-state action and verify the controlled light independently. Record instrument, setup, limits, measured results, and board revision. A qualified engineer must review mains isolation, creepage/clearance, fuse/protection, enclosure, touch safety, and applicable compliance requirements before any mains energization.
+## Electrical and power gates
 
-## Release criteria
+1. Confirm the IRM-10-5 output tolerance, derating, ripple, and temperature in the intended enclosure. Its nominal 5 V rail feeds the TSR 2-2433, which specifies 4.75 V minimum input. Scope the TSR input and 3.3 V output through startup, Wi-Fi transmit bursts, radar startup, and low/high temperature conditions.
+2. Measure 5 V and 3.3 V peak/average loads under the actual firmware and radar. Check converter temperature, reset behavior, brownouts, transient response, capacitor effective values under bias, and startup after short power interruptions.
+3. Verify LD2410C TX/RX signal levels and power-off behavior. Confirm reliable 256 kbaud UART at the ESP32 pins with a scope or logic analyzer. Keep `R6` DNP unless a measured and datasheet-backed need changes.
+4. Inspect the USB-C pin map, CC pull-downs, VBUS isolation, ESD exposure, pair geometry, and both cable orientations with a current-limited SELV-powered board.
+5. Have a qualified engineer review AC mains protection, fuse I²t and interrupt rating, MOV/X2 ratings, creepage/clearance, isolation construction, touch protection, enclosure, and applicable compliance tests. Do not energize mains before written review and approved lab setup.
 
-Do not call the design production-ready until the routed KiCad revision passes ERC/DRC, power and signal issues are closed with calculations and measurements, fabrication files match that revision, target firmware build and regression tests pass, low-voltage hardware tests are recorded, the real light endpoint is verified, and a qualified electrical safety/compliance review is complete.
+## Firmware and system gates
+
+- The clean ESP-IDF v6.1.1 ESP32-C6 build has passed in the `espressif/idf:v6.1.1` container. Re-run it in CI/release builds and retain the log; run `./firmware/tests/run_host_tests.sh` as a separate host regression suite.
+- Exercise missing Wi-Fi, router loss, DNS/time failure, TLS rejection, webhook timeout, server error, sensor disconnect, malformed reports, reset, and recovery on the physical board.
+- Keep the HTTP `/status` endpoint on a trusted LAN; bearer tokens sent over HTTP can be observed by local network participants. Do not forward the port to the internet.
+- Verify the external endpoint implements idempotent set-state operations. Independently observe the actual lamp. `light_on` and `last_delivered` are software desired/delivery states, not physical light feedback.
+- Zigbee control, Bluetooth provisioning, dimming/RGB, direct load switching, and OTA are not implemented.
+
+## Release checklist
+
+1. Resolve the schematic ERC warnings and inspect all 11 reported unconnected wire endpoints.
+2. Complete human review of all PCB routing, antenna region, isolation geometry, USB routing, power widths, and fabricator stack-up.
+3. Close the power, UART, USB, surge, fuse, and enclosure gates with calculations and measurements.
+4. Regenerate exports from the approved source and verify the Gerber/drill set with an independent viewer and the chosen fabricator.
+5. Fabricate a low-voltage prototype; record rail, reset, USB, radar, RF, thermal, and webhook/lamp test evidence by board revision.
+6. Complete qualified electrical safety and product compliance review before mains testing or production.
+
+Until every applicable gate has evidence and an engineering owner’s approval, keep the output folder labelled `review-candidate` and do not market or ship the project as production-ready.

@@ -181,15 +181,7 @@
         )
       )
     )
-    (fp_text reference "R_CC2" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "5.1kΩ" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -199,42 +191,10 @@
         )
       )
     )
-    (fp_text user "5.1kΩ"
-      (at 0 1.3050234574427222 0)
-      (layer F.SilkS)
-      (uuid 67a9928a-39de-42ec-b856-0f7ad28ac19a__bd79d98f-3542-c68b-7d08-c8a9fe1b19d2.shapes_11e711f5165ae520a23b83ee25907c2e)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_text user "R_CC2"
-      (at 0 -1.0349765425572741 0)
-      (layer F.SilkS)
-      (uuid 67a9928a-39de-42ec-b856-0f7ad28ac19a__bd79d98f-3542-c68b-7d08-c8a9fe1b19d2.shapes_c925281955535d67733287ff8155af39)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start -0.1535999999999973 -0.379999999999999)
-      (end 0.1536000000000115 -0.379999999999999)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start -0.1535999999999973 0.38000000000000256)
-      (end 0.1536000000000115 0.38000000000000256)
-      (layer F.SilkS)
-      (width 0.12)
-    )
+
+
+
+
     (pad 2 smd roundrect
       (at 0.5100000000000051 0 0)
       (size 0.54 0.64)

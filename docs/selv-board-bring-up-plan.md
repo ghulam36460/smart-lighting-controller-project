@@ -1,10 +1,43 @@
 # SELV Board Bring-Up Plan
 
-**Do not apply mains to this unverified board.** Leave J_AC physically disconnected. Use only an isolated, current-limited SELV bench supply. No host USB or grounded probe connections during any later mains testing unless a qualified engineer has approved the equipment and setup. Low-voltage success is not a mains release.
+**Do not apply mains to this unverified board.** Use only an isolated, current-limited SELV bench source for the steps below. Keep J1 physically disconnected. Low-voltage checks are not isolation qualification or mains approval.
 
-1. **Power off:** Leave PS1 unpopulated or positively isolate its DC output before injection; don't back-drive it. Keep radar disconnected for first power. Inspect bridges, part orientation and pin mappings, verify no persistent rail short and no unintended primary-to-secondary continuity (not an isolation qualification). Verify USB VBUS is separate from 5V and 3V3; in the netlist VBUS only connects receptacle pins and does not power the board.
-2. **SELV startup:** With USB unplugged, feed regulated 5.0 V to verified secondary 5V/GND points; start with a low current limit and MCU held in reset. Check for current limiting or heating; do not blindly raise the limit. Check 3V3 and LED resistor drop (roughly 0.9–1.4 V in the simplified cases, not a hardware spec). Scope 5V/3V3/EN at startup and reset release. Pass when 3V3 is stable near 3.3 V and within module limits, no oscillation, EN stays low during reset and rises cleanly only after rail stabilization. Compare with ≈13.9 ms ideal EN-to-2.475 V baseline; check slow ramps and quick off/on cycles separately.
-3. **USB/BOOT:** Keep SELV power on and check that the board does not drive USB VBUS. Verify both CC pull-downs and connector mapping before using a host. Connect a known data cable; verify enumeration in both plug orientations. GPIO12 is D− and GPIO13 is D+. Hold BOOT (GPIO9), press/release RESET, wait for EN to rise, then release BOOT. Confirm ROM download mode via a non-writing chip-identification command, then verify normal reset with BOOT released. If entry fails, scope GPIO9/EN, verify GPIO8 strap state against Espressif boot requirements, and check D+/D− and CC. No firmware write required for this check.
-4. **Radar:** Keep TX isolated from IO5 until the divider is corrected or qualified. Power radar from controlled 5 V; scope TX and OUT and check RX requirements and unpowered behavior. Existing divider is predicted to deliver 2.20 V versus 2.475 V guaranteed ESP high at 3.3 V. After an approved fix, scope IO5 at both levels and verify reliable 256 kbaud framing and presence changes.
-5. **Load and thermal:** Use a bench source with sufficient reserve, monitor peak current at radar startup and overlapping Wi-Fi TX, and scope 5V and 3V3 at the loads. Verify no brownouts, dropout, resets or ringing; test low input and hot enclosed steady operation after confirming the regulator/cap network. Capture peak/average current and regulator temperature; stop for current limit, a sustained rail excursion or unexpected heating. Do not infer HLK compliance from the bench supply; the 600 mA source allocation and the capacitor/ESR issues remain open.
-6. **Mains release hold:** Separate qualified review of insulation/creepage/clearance, protection/fuse and component ratings, enclosure and touch safety, and relevant compliance tests is required before any mains energization. Record measurements and disposition of each blocker before proceeding.
+## Preparation
+
+1. Confirm the PCB revision and inspect both sides under magnification. Check component orientation, solder bridges, pad numbers, isolation boundary, USB connector joints, and the TSR 2-2433 pin-1 mark.
+2. Leave PS1 unpopulated or positively isolate its secondary output before injecting bench power. Do not back-drive the AC/DC module. Keep USB unplugged and initially disconnect U3.
+3. With an ohmmeter, check 5 V-to-ground and 3.3 V-to-ground resistance and look for unintended primary-to-secondary continuity. These checks do not prove reinforced insulation or creepage/clearance compliance.
+4. Verify J2 VBUS is not connected to the 5 V rail. Verify the USB shell and CC1/CC2 connections against the schematic before using a host.
+
+## First 5 V and 3.3 V power-up
+
+1. Inject regulated, isolated 5.0 V at a verified secondary-side 5 V/GND point with PS1 isolated, USB disconnected, and U3 disconnected. Start with a conservative current limit; do not raise it blindly if the supply enters current limit.
+2. Check the 5 V rail, U1 input, and 3.3 V output. Watch for heating, current limit, oscillation, or unexpected current. The TSR 2-2433 specifies a 4.75 V minimum input; capture voltage at its pins, not only at the bench supply.
+3. Scope EN during slow and fast supply ramps, reset assertion/release, and rapid off/on cycles. Record 3.3 V, EN, input current, and reset behavior. Confirm stable power within the ESP32-C6 limits before releasing reset.
+4. Check LED1 voltage/current and regulator temperature. Do not infer regulator temperature or power margin from the module data sheet alone.
+
+## USB and boot
+
+1. With SELV power still applied and PS1 isolated, verify the board does not drive USB VBUS. Check both CC pull-downs and D+/D− continuity and isolation from the board power rail.
+2. Connect a known data cable in both orientations. Confirm USB Serial/JTAG enumeration without powering through VBUS.
+3. Hold SW1 (GPIO9 BOOT), tap SW2 (EN/RESET), wait for EN to rise, then release SW1. Confirm ROM download mode using a non-writing identification command. Check normal reset after releasing BOOT.
+
+## Radar and UART
+
+1. Keep U3 disconnected until 5 V and 3.3 V are stable. Connect the selected LD2410C variant using a current-limited 5 V source.
+2. Keep R6 (2 kΩ shunt) DNP. R7 is the 1 kΩ TX series resistor. Scope sensor TX, the ESP32 RX side, sensor OUT, and ground reference. Confirm logic levels and power-off behavior before enabling the UART in firmware.
+3. Run the parser against actual normal reports at 256000 baud, 8-N-1. Record framing errors, report cadence, distance/state, and behavior after unplugging or blocking the radar.
+
+## Load, network, and thermal checks
+
+1. Capture peak and average current on both rails during radar start, Wi-Fi association, sustained transmit, webhook retries, and sensor recovery.
+2. Scope the IRM-10-5 output and TSR 2-2433 input/output at their pins. Look for startup sag, ripple, overshoot, resets, brownouts, or unstable behavior.
+3. Measure converter and surrounding board temperatures at low/high ambient temperatures in the intended enclosure. Confirm all derating and component limits using the selected manufacturer's current data.
+4. Test missing Wi-Fi, router loss, DNS/NTP failure, TLS failure, webhook timeout, server error, and recovery. Confirm the receiver sets explicit ON/OFF state rather than toggling.
+5. Verify the actual controlled light independently. The firmware's `/status` fields describe desired/delivered software state, not physical lamp feedback.
+
+## Mains release hold
+
+Do not connect J1 to AC. Before any mains test, a qualified engineer must review the isolation barrier and creepage/clearance on all copper layers, board manufacturing construction, fuse coordination and interruption rating, MOV/X2 ratings, enclosure/touch safety, USB/probe isolation, and applicable compliance tests. Mains testing requires an approved lab setup and written disposition of the blockers.
+
+Record every result with board revision, firmware hash/configuration, instrument and probe, test setup, ambient temperature, limits, measured values, and pass/fail decision. Fabrication release remains blocked until the [`production readiness gates`](production-readiness.md) are closed.

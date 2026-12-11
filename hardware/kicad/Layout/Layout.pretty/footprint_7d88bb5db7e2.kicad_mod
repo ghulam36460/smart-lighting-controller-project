@@ -137,15 +137,7 @@
         )
       )
     )
-    (fp_text reference "PS1" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "HLK-PM01" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -155,126 +147,24 @@
         )
       )
     )
-    (fp_text user "PS1"
-      (at 14.68 1.3050234574427222 0)
-      (layer F.SilkS)
-      (uuid 402e5f58-299c-4542-b624-5bfb1d1d3513__c5d3c389-644b-b0f4-c967-26ce1559497f.shapes_da218aee965c6987413f21b6a28938c4)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_text user "PS1"
-      (at -3.9399999999999977 -0.41497654255727756 0)
-      (layer F.SilkS)
-      (uuid 402e5f58-299c-4542-b624-5bfb1d1d3513__c5d3c389-644b-b0f4-c967-26ce1559497f.shapes_deb2a0402b7d3a648ab4e897c5f83817)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start -2.299999999999997 12.5)
-      (end 31.7 12.5)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 31.7 12.5)
-      (end 31.7 -7.5)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -2.299999999999997 12.5)
-      (end -2.299999999999997 0.9900000000000002)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -2.299999999999997 -7.5)
-      (end 31.7 -7.5)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -1.2899999999999991 0)
-      (end -2.2900000000000134 1)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -2.2900000000000134 -1)
-      (end -1.2899999999999991 0)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -2.299999999999997 -1)
-      (end -2.299999999999997 -7.5)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -2.549999999999997 12.75)
-      (end 31.95 12.75)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start 31.95 12.75)
-      (end 31.95 -7.75)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start 31.95 -7.75)
-      (end -2.549999999999997 -7.75)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start -2.549999999999997 -7.75)
-      (end -2.549999999999997 12.75)
-      (layer F.SilkS)
-      (width 0.05)
-    )
-    (fp_line
-      (start -2.3999999999999986 -7.6)
-      (end -2.3999999999999986 12.6)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start -2.3999999999999986 12.6)
-      (end 31.8 12.6)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start 31.8 12.6)
-      (end 31.8 -7.6)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start 31.8 -7.6)
-      (end -2.3999999999999986 -7.6)
-      (layer F.SilkS)
-      (width 0.12)
-    )
-    (fp_line
-      (start -2.7900000000000134 -1)
-      (end -2.7900000000000134 1.0099999999999998)
-      (layer F.SilkS)
-      (width 0.12)
-    )
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     (pad 3 thru_hole circle
       (at 29.4 -5.199999999999999 0)
       (size 2.3 2.3)

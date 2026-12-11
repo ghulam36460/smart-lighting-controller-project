@@ -1,7 +1,24 @@
 # Completion Handoff
 
-The user’s “complete please” approved proceeding with routing after the earlier placement checkpoint. No further placement approval is needed for routing the existing plan. The session ended when ACUs ran out. Routing reported no available ACUs; no new routing, check, firmware build, or simulation result was confirmed. Check live state and existing files before resuming or duplicating work.
+## Work completed in the current repository state
 
-1. **PCB:** Start with fresh ERC, airwire, and unfiltered DRC. Previous session reported placed parts and remaining airwires, not a current check. Validate applicable mains-to-SELV creepage and clearance on all layers and ESP32 antenna keepout. Route the critical nets (USB, power) before the remaining nets, then recheck connectivity and DRC. Do not treat DRC or simulation as mains safety approval.
-2. **Firmware:** Recover C ESP-IDF and Rust source from the attached [report](https://cdn.flux.ai/project/chat/attachments/Smart_Lighting_PCB_Complete_Report-b0721b60-98a7-45e9-b52a-a0d14d0a68d4.pdf). Match all GPIO to live nets. Prior session reported USB on GPIO12/13 and BOOT on GPIO9. Build and test the radar parser; provide firmware sources, build artifacts and flash instructions. Do not imply there is an onboard load switch without schematic evidence.
-3. **Simulation and bring-up:** Verify actual values/topology; run EN transient, LED current and radar UART divider analysis if populated. Check AMS1117 dropout, dissipation, capacitor requirements and 5 V source budget. Document model assumptions and results. Update the bring-up plan for isolated low-voltage testing first. No mains power until the isolation design is reviewed and confirmed.
+- Replaced the earlier undersized 5 V source and linear regulator with a Mean Well IRM-10-5 5 V/2 A AC/DC module and TRACO TSR 2-2433 3.3 V/2 A buck regulator.
+- Updated the radar TX network to a 1 kΩ series resistor and marked the 2 kΩ shunt DNP.
+- Replaced the component references with numbered KiCad designators and synchronized the schematic, board, unconnected-pad names, local symbol library, and BOM fields.
+- Completed outer-layer signal routing on the four-layer board, preserved inner ground planes, refilled copper, and passed KiCad DRC with zero violations, unconnected pads, and footprint/parity errors.
+- Generated current schematic/assembly PDFs, Gerbers, PTH/NPTH drill outputs, placement data, BOMs, STEP model, DRC/ERC reports, and checksums under `hardware/manufacturing/review-candidate/`.
+- Passed a clean ESP-IDF v6.1.1 ESP32-C6 target build (0x32640-byte image; 80% app partition free) and reran the ASan/UBSan host suite.
+- Updated root project documentation to describe the current board and to identify engineering and physical release gates.
+
+## Work still required
+
+1. Review and resolve the schematic's ERC warnings, especially the 11 unconnected wire endpoints. Do not mask them by changing ERC severity.
+2. Manually review all routes, copper/clearance, USB differential pair geometry, antenna clearance, regulator/power paths, and the isolation boundary. DRC is not a safety review.
+3. Confirm the selected fabricator stack-up and recalculate any controlled-impedance traces. Review the candidate Gerbers and drills in an independent viewer before release.
+4. Keep the clean ESP-IDF v6.1.1 target build and host regression tests in release automation; run physical firmware failure/recovery checks.
+5. Fabricate a low-voltage prototype and follow `selv-board-bring-up-plan.md`; record actual rail, USB, UART, RF, thermal, and light-automation evidence.
+6. Obtain qualified mains safety/compliance review. Keep AC disconnected until it is complete.
+
+## Repository workflow
+
+Open `hardware/kicad/Layout/Layout.kicad_pro` in KiCad. Regenerate the current review package with `scripts/export-kicad-review-candidate.sh`. The output is intentionally named `review-candidate` and is not a production-release package. The current project has no selected license.

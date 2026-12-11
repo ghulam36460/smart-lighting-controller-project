@@ -1,0 +1,4413 @@
+(export
+	(version "E")
+	(design
+		(source "/work/hardware/kicad/Layout/Layout.kicad_sch")
+		(date "2026-12-11T22:43:41")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Layout.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100uF")
+			(footprint "Flux:footprint_07b868e7e9dd")
+			(fields
+				(field
+					(name "MPN") "CL31A107MQHNNNE")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Role Details") "5V rail bulk capacitor after the isolated IRM-10-5 output; effective capacitance, ripple, load transient and startup behavior require measurement.")
+				(field
+					(name "Package") "SMD_1206_3216Metric")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Capacitance") "100")
+				(field
+					(name "Role") "Bulk")
+				(field
+					(name "Footprint") "Flux:footprint_07b868e7e9dd")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL31A107MQHNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Role Details")
+				(value "5V rail bulk capacitor after the isolated IRM-10-5 output; effective capacitance, ripple, load transient and startup behavior require measurement.")
+			)
+			(property
+				(name "Package")
+				(value "SMD_1206_3216Metric")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Capacitance")
+				(value "100")
+			)
+			(property
+				(name "Role")
+				(value "Bulk")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "64cd2eea-cbca-59d3-b9c7-07812a2f4738")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "Flux:footprint_36936aa1cb7a")
+			(fields
+				(field
+					(name "MPN") "CL05B104KP5NNNC")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Role") "Decoupling")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Role Details") "100nF high-frequency bypass on the 5V sensor and regulator input rail.")
+				(field
+					(name "Capacitance") "100")
+				(field
+					(name "Footprint") "Flux:footprint_36936aa1cb7a")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL05B104KP5NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Role")
+				(value "Decoupling")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Role Details")
+				(value "100nF high-frequency bypass on the 5V sensor and regulator input rail.")
+			)
+			(property
+				(name "Capacitance")
+				(value "100")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6fec0d7c-8235-5793-b7a8-a333e9b2a270")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "Flux:footprint_c51b3928ef48")
+			(fields
+				(field
+					(name "MPN") "X2-104K-275VAC")
+				(field
+					(name "Manufacturer") "NDF(达孚)")
+				(field
+					(name "Role Details") "100nF X2 capacitor across AC input; confirm component approvals, value and EMC behavior for the IRM-10-5 input circuit.")
+				(field
+					(name "Capacitance") "100n")
+				(field
+					(name "JLCPCB Part Class") "Extended Part")
+				(field
+					(name "Part Type") "Suppression Capacitors")
+				(field
+					(name "Package or Case Code") "CAP-TH_L10.0-W5.0-P7.50-D0.6")
+				(field
+					(name "LCSC Part Number") "C914482")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Role") "Power Filtering")
+				(field
+					(name "Footprint") "Flux:footprint_c51b3928ef48")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_d5501cfe_b825_48c6_b39e_7bb90ed31fc8_e5423157_0107_45d3_91bf_992bedea2b6c_239a5e59")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "X2-104K-275VAC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "NDF(达孚)")
+			)
+			(property
+				(name "Role Details")
+				(value "100nF X2 capacitor across AC input; confirm component approvals, value and EMC behavior for the IRM-10-5 input circuit.")
+			)
+			(property
+				(name "Capacitance")
+				(value "100n")
+			)
+			(property
+				(name "JLCPCB Part Class")
+				(value "Extended Part")
+			)
+			(property
+				(name "Part Type")
+				(value "Suppression Capacitors")
+			)
+			(property
+				(name "Package or Case Code")
+				(value "CAP-TH_L10.0-W5.0-P7.50-D0.6")
+			)
+			(property
+				(name "LCSC Part Number")
+				(value "C914482")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Role")
+				(value "Power Filtering")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a32f234-dd6a-5995-b779-b58bc526ef52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "1uF")
+			(footprint "Flux:footprint_e7f0d6f61566")
+			(fields
+				(field
+					(name "MPN") "CL10B105KO8NNNC")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Package") "SMD_0603_1608Metric")
+				(field
+					(name "Role Details") "EN RC delay capacitor; Espressif suggests 10k and usually 1uF.")
+				(field
+					(name "Role") "Timing")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Capacitance") "1")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Footprint") "Flux:footprint_e7f0d6f61566")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B105KO8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0603_1608Metric")
+			)
+			(property
+				(name "Role Details")
+				(value "EN RC delay capacitor; Espressif suggests 10k and usually 1uF.")
+			)
+			(property
+				(name "Role")
+				(value "Timing")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Capacitance")
+				(value "1")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b023789f-e774-5cf7-8dc0-48110b0877f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "10uF")
+			(footprint "Flux:footprint_5f0a91432b53")
+			(fields
+				(field
+					(name "MPN") "CL21A106KPFNNNE")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Role Details") "10uF input bypass at the TSR 2-2433 input; confirm effective capacitance and transient response on the assembled board.")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Package") "SMD_0805_2012Metric")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Role") "Decoupling")
+				(field
+					(name "Capacitance") "10")
+				(field
+					(name "Footprint") "Flux:footprint_5f0a91432b53")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A106KPFNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Role Details")
+				(value "10uF input bypass at the TSR 2-2433 input; confirm effective capacitance and transient response on the assembled board.")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0805_2012Metric")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Role")
+				(value "Decoupling")
+			)
+			(property
+				(name "Capacitance")
+				(value "10")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f5ad8201-cab6-54f2-befb-87686a7b34c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "22uF")
+			(footprint "Flux:footprint_ef148cf4345a")
+			(fields
+				(field
+					(name "MPN") "CL21A226MQQNNNE")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Package") "SMD_0805_2012Metric")
+				(field
+					(name "Role") "Decoupling")
+				(field
+					(name "Role Details") "22uF local 3V3 reservoir; verify effective capacitance under DC bias and rail transient performance.")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Capacitance") "22")
+				(field
+					(name "Footprint") "Flux:footprint_ef148cf4345a")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A226MQQNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0805_2012Metric")
+			)
+			(property
+				(name "Role")
+				(value "Decoupling")
+			)
+			(property
+				(name "Role Details")
+				(value "22uF local 3V3 reservoir; verify effective capacitance under DC bias and rail transient performance.")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Capacitance")
+				(value "22")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7e6e769e-fc2d-51d8-bae3-4160db8f04fc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "22uF")
+			(footprint "Flux:footprint_50702b16f87a")
+			(fields
+				(field
+					(name "MPN") "CL21A226MQQNNNE")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Role Details") "ESP32-C6 3.3V bulk capacitor per Espressif peripheral schematic C1 22uF.")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Package") "SMD_0805_2012Metric")
+				(field
+					(name "Role") "Bulk")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Capacitance") "22")
+				(field
+					(name "Footprint") "Flux:footprint_50702b16f87a")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A226MQQNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Role Details")
+				(value "ESP32-C6 3.3V bulk capacitor per Espressif peripheral schematic C1 22uF.")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0805_2012Metric")
+			)
+			(property
+				(name "Role")
+				(value "Bulk")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Capacitance")
+				(value "22")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3d703948-af23-5316-8f11-480e382f1a16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100nF")
+			(footprint "Flux:footprint_6a191165a335")
+			(fields
+				(field
+					(name "MPN") "CL05B104KP5NNNC")
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "Voltage Rating") "10")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Role Details") "100nF ESP32-C6 high-frequency decoupling near 3V3 pin.")
+				(field
+					(name "Role") "Decoupling")
+				(field
+					(name "Designator Prefix") "C")
+				(field
+					(name "Part Type") "Non-Polarized Capacitor")
+				(field
+					(name "Capacitance") "100")
+				(field
+					(name "Footprint") "Flux:footprint_6a191165a335")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL05B104KP5NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "10")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Role Details")
+				(value "100nF ESP32-C6 high-frequency decoupling near 3V3 pin.")
+			)
+			(property
+				(name "Role")
+				(value "Decoupling")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "C")
+			)
+			(property
+				(name "Part Type")
+				(value "Non-Polarized Capacitor")
+			)
+			(property
+				(name "Capacitance")
+				(value "100")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9675d7a3-4ab4-5ef2-9155-78492d9931af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "T1A 250VAC")
+			(footprint "Flux:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open")
+			(datasheet "https://www.littelfuse.com/assetdocs/littelfuse-5x20mm-ceramic-fuse-215-series-datasheet?assetguid=5b5138d7-7cd3-4d2b-b91e-05b4137b1f3a")
+			(fields
+				(field
+					(name "MPN") "0215001.MXP")
+				(field
+					(name "Manufacturer") "Littelfuse")
+				(field
+					(name "Role") "Protection")
+				(field
+					(name "Part Type") "Circuit Protection Devices")
+				(field
+					(name "Role Details") "T1A 250VAC high-breaking-capacity ceramic fuse installed in SCHURTER OGN holder 0031.8201 with cover 0853.0575. Confirm fuse coordination and prospective fault current.")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Designator Prefix") "U")
+				(field
+					(name "Holder MPN") "0031.8201")
+				(field
+					(name "Cover MPN") "0853.0575")
+				(field
+					(name "Footprint") "Flux:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/assetdocs/littelfuse-5x20mm-ceramic-fuse-215-series-datasheet?assetguid=5b5138d7-7cd3-4d2b-b91e-05b4137b1f3a")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_ba291490_4fc2_44b5_979b_4de0652485c6_f1d81f06_b749_4cbc_a763_dca5c6f2ce4d_6eca4e53")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "0215001.MXP")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Littelfuse")
+			)
+			(property
+				(name "Role")
+				(value "Protection")
+			)
+			(property
+				(name "Part Type")
+				(value "Circuit Protection Devices")
+			)
+			(property
+				(name "Role Details")
+				(value "T1A 250VAC high-breaking-capacity ceramic fuse installed in SCHURTER OGN holder 0031.8201 with cover 0853.0575. Confirm fuse coordination and prospective fault current.")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "U")
+			)
+			(property
+				(name "Holder MPN")
+				(value "0031.8201")
+			)
+			(property
+				(name "Cover MPN")
+				(value "0853.0575")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cb378a03-d7ce-5d42-b5ea-90b6faf73dab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "DB127V-5.08-2P-GN-S")
+			(footprint "Flux:footprint_05a80194c13e")
+			(fields
+				(field
+					(name "MPN") "DB127V-5.08-2P-GN-S")
+				(field
+					(name "Manufacturer") "DORABO")
+				(field
+					(name "Designator Prefix") "J")
+				(field
+					(name "Part Type") "Connector")
+				(field
+					(name "Role Details") "2-position screw terminal for AC mains line and neutral input; must observe mains safety spacing.")
+				(field
+					(name "Role") "Connector")
+				(field
+					(name "Footprint") "Flux:footprint_05a80194c13e")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_14534424_585e_4330_9a7b_1ebd60f90137_84f6c206_70d7_4e1f_8684_05c6577f187a_e7c54b0f")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "DB127V-5.08-2P-GN-S")
+			)
+			(property
+				(name "Manufacturer")
+				(value "DORABO")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "J")
+			)
+			(property
+				(name "Part Type")
+				(value "Connector")
+			)
+			(property
+				(name "Role Details")
+				(value "2-position screw terminal for AC mains line and neutral input; must observe mains safety spacing.")
+			)
+			(property
+				(name "Role")
+				(value "Connector")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9948aac-fc28-583a-917c-5be7757306e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "USB-C 2.0 Receptacle")
+			(footprint "Flux:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+			(datasheet "https://gct.co/connector/usb4105")
+			(fields
+				(field
+					(name "MPN") "USB4105-GF-A")
+				(field
+					(name "Manufacturer") "GCT")
+				(field
+					(name "Role Details") "USB-C 2.0 connector for ESP32-C6 native USB Serial/JTAG; configured as sink with CC pull-downs.")
+				(field
+					(name "Symbol Style") "parametric-v1")
+				(field
+					(name "Part Type") "USB C")
+				(field
+					(name "Role") "Connector")
+				(field
+					(name "Designator Prefix") "J")
+				(field
+					(name "Purchase Url")
+				)
+				(field
+					(name "Footprint") "Flux:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet") "https://gct.co/connector/usb4105")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_2caf5544_c7f0_46d0_aaf4_3d541fbfaf23_d1f3ce11_8b11_4d7a_b0a9_deb1ccb1b767_e49ebdf7")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "USB4105-GF-A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "GCT")
+			)
+			(property
+				(name "Role Details")
+				(value "USB-C 2.0 connector for ESP32-C6 native USB Serial/JTAG; configured as sink with CC pull-downs.")
+			)
+			(property
+				(name "Symbol Style")
+				(value "parametric-v1")
+			)
+			(property
+				(name "Part Type")
+				(value "USB C")
+			)
+			(property
+				(name "Role")
+				(value "Connector")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "J")
+			)
+			(property
+				(name "Purchase Url")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "920758d8-f919-5cc7-96eb-24bce0153b23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "CC1")
+						)
+						(pin
+							(num "CC2")
+						)
+						(pin
+							(num "VBUS")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "SBU1")
+						)
+						(pin
+							(num "SBU2")
+						)
+						(pin
+							(num "D-")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "D+")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LED1")
+			(value "LTST-C170KGKT")
+			(footprint "Flux:footprint_f9aec99d2a75")
+			(fields
+				(field
+					(name "MPN") "LTST-C170KGKT")
+				(field
+					(name "Manufacturer") "Lite-On Inc.")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Designator Prefix") "LED")
+				(field
+					(name "Role") "Indicator")
+				(field
+					(name "Part Type") "LED")
+				(field
+					(name "Role Details") "Green 0805 LED indicates 3.3V rail present through 1k current-limit resistor.")
+				(field
+					(name "Forward Voltage") "2")
+				(field
+					(name "Footprint") "Flux:footprint_f9aec99d2a75")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_00f741ff_a761_4268_a0b8_df2a05e3fed1_1ebbc480_ab28_4b1a_a3dd_c62297a40fc5_4964827e")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C170KGKT")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On Inc.")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "LED")
+			)
+			(property
+				(name "Role")
+				(value "Indicator")
+			)
+			(property
+				(name "Part Type")
+				(value "LED")
+			)
+			(property
+				(name "Role Details")
+				(value "Green 0805 LED indicates 3.3V rail present through 1k current-limit resistor.")
+			)
+			(property
+				(name "Forward Voltage")
+				(value "2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2f68d7c-b1f3-563f-97f3-2a5cdc37ee19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "MOV1")
+			(value "MOV-14D471K")
+			(footprint "Flux:footprint_d6ec2c51a2d9")
+			(fields
+				(field
+					(name "MPN") "MOV-14D471K")
+				(field
+					(name "Manufacturer") "BOURNS")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "JLCPCB Part Class") "Extended Part")
+				(field
+					(name "Part Type") "Varistors")
+				(field
+					(name "LCSC Part Number") "C1527439")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Role Details") "Across-line surge suppressor; verify voltage and energy ratings against the supply, fuse let-through and applicable safety requirements.")
+				(field
+					(name "Package or Case Code") "RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80")
+				(field
+					(name "Role") "Protection")
+				(field
+					(name "Footprint") "Flux:footprint_d6ec2c51a2d9")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_4e5361d8_e2b5_4e78_b0b1_030ac36ee7c0_172b9ec9_691f_43c4_bff7_b7d59e4bd6f4_4563acb4")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "MOV-14D471K")
+			)
+			(property
+				(name "Manufacturer")
+				(value "BOURNS")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "JLCPCB Part Class")
+				(value "Extended Part")
+			)
+			(property
+				(name "Part Type")
+				(value "Varistors")
+			)
+			(property
+				(name "LCSC Part Number")
+				(value "C1527439")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Role Details")
+				(value "Across-line surge suppressor; verify voltage and energy ratings against the supply, fuse let-through and applicable safety requirements.")
+			)
+			(property
+				(name "Package or Case Code")
+				(value "RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80")
+			)
+			(property
+				(name "Role")
+				(value "Protection")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "09b089be-47fc-5466-b49d-165452e9974b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "PS1")
+			(value "IRM-10-5")
+			(footprint "Flux:Converter_ACDC_MeanWell_IRM-10-xx_THT")
+			(datasheet "https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF")
+			(fields
+				(field
+					(name "MPN") "IRM-10-5")
+				(field
+					(name "Manufacturer") "Mean Well")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Part Type") "ACDC")
+				(field
+					(name "Role Details") "Isolated 5V, 2A AC/DC supply. Verify enclosure temperature, load derating, creepage/clearance, and fuse coordination before release.")
+				(field
+					(name "Role") "Power Conversion")
+				(field
+					(name "Designator Prefix") "PS")
+				(field
+					(name "Footprint") "Flux:Converter_ACDC_MeanWell_IRM-10-xx_THT")
+				(field
+					(name "Datasheet") "https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_6b312ec0_8453_58d3_07b8_b2ec50303c34_f8778222_43e8_49e3_8d8b_cb64eebaed30_80f8f3c2")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "IRM-10-5")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Mean Well")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Part Type")
+				(value "ACDC")
+			)
+			(property
+				(name "Role Details")
+				(value "Isolated 5V, 2A AC/DC supply. Verify enclosure temperature, load derating, creepage/clearance, and fuse coordination before release.")
+			)
+			(property
+				(name "Role")
+				(value "Power Conversion")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "PS")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "524597da-401b-5c66-92be-59fa08b33697")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "0.01MΩ")
+			(footprint "Flux:footprint_6a4fa187d045")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Role") "Pull Up / Down")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Resistance") "10000")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Role Details") "10k pull-up for ESP32-C6 GPIO9 BOOT strap.")
+				(field
+					(name "Footprint") "Flux:footprint_6a4fa187d045")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Role")
+				(value "Pull Up / Down")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Resistance")
+				(value "10000")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Role Details")
+				(value "10k pull-up for ESP32-C6 GPIO9 BOOT strap.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0624a32-422a-50f7-9087-fd04e1c70518")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1kΩ")
+			(footprint "Flux:footprint_9e2ae9d2fc96")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Role") "Pull Up / Down")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Role Details") "5.1k USB-C CC1 sink pull-down.")
+				(field
+					(name "Resistance") "5100")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Footprint") "Flux:footprint_9e2ae9d2fc96")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Role")
+				(value "Pull Up / Down")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Role Details")
+				(value "5.1k USB-C CC1 sink pull-down.")
+			)
+			(property
+				(name "Resistance")
+				(value "5100")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9c50d0b0-bc1c-5e18-ab19-192284df7204")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "5.1kΩ")
+			(footprint "Flux:footprint_9e2ae9d2fc96")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Role Details") "5.1k USB-C CC2 sink pull-down.")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Resistance") "5100")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Role") "Pull Up / Down")
+				(field
+					(name "Footprint") "Flux:footprint_9e2ae9d2fc96")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Role Details")
+				(value "5.1k USB-C CC2 sink pull-down.")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Resistance")
+				(value "5100")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Role")
+				(value "Pull Up / Down")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bde808db-b092-5662-b5f9-5b23acee2440")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "0.01MΩ")
+			(footprint "Flux:footprint_0113f0cb54e7")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Role") "Pull Up / Down")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Role Details") "10k pull-up for ESP32-C6 EN pin.")
+				(field
+					(name "Resistance") "10000")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Footprint") "Flux:footprint_0113f0cb54e7")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Role")
+				(value "Pull Up / Down")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Role Details")
+				(value "10k pull-up for ESP32-C6 EN pin.")
+			)
+			(property
+				(name "Resistance")
+				(value "10000")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6f232802-12b7-562d-b923-b5167eb8e649")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1kΩ")
+			(footprint "Flux:footprint_83c09179abdb")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Role") "Current Limiting")
+				(field
+					(name "Role Details") "Limits green power LED current from the 3.3V rail.")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Resistance") "1000")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Footprint") "Flux:footprint_83c09179abdb")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Role")
+				(value "Current Limiting")
+			)
+			(property
+				(name "Role Details")
+				(value "Limits green power LED current from the 3.3V rail.")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Resistance")
+				(value "1000")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f085148-7b79-5d6a-889b-982a06d03f5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "2kΩ DNP")
+			(footprint "Flux:footprint_6a4fa187d045")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-072KL")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Role Details") "Optional UART RX divider shunt. Leave DNP because LD2410C TX is 3.3V logic; the 1k series resistor remains populated.")
+				(field
+					(name "Role") "Optional UART Shunt (DNP)")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Resistance") "2000")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Footprint") "Flux:footprint_6a4fa187d045")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-072KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Role Details")
+				(value "Optional UART RX divider shunt. Leave DNP because LD2410C TX is 3.3V logic; the 1k series resistor remains populated.")
+			)
+			(property
+				(name "Role")
+				(value "Optional UART Shunt (DNP)")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Resistance")
+				(value "2000")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8d403b94-da93-5b2d-8e9b-e5bb2eb88588")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "1kΩ")
+			(footprint "Flux:footprint_6a4fa187d045")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Part Type") "Resistor")
+				(field
+					(name "Role Details") "1k series resistor from LD2410C 3.3V TX to ESP32-C6 UART RX; the optional 2k shunt is DNP.")
+				(field
+					(name "Allow Substitutes") "Yes")
+				(field
+					(name "Role") "UART Series Resistor")
+				(field
+					(name "Designator Prefix") "R")
+				(field
+					(name "Tolerance") "1")
+				(field
+					(name "Resistance") "1000")
+				(field
+					(name "Package") "SMD_0402_1005Metric")
+				(field
+					(name "Footprint") "Flux:footprint_6a4fa187d045")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Part Type")
+				(value "Resistor")
+			)
+			(property
+				(name "Role Details")
+				(value "1k series resistor from LD2410C 3.3V TX to ESP32-C6 UART RX; the optional 2k shunt is DNP.")
+			)
+			(property
+				(name "Allow Substitutes")
+				(value "Yes")
+			)
+			(property
+				(name "Role")
+				(value "UART Series Resistor")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "R")
+			)
+			(property
+				(name "Tolerance")
+				(value "1")
+			)
+			(property
+				(name "Resistance")
+				(value "1000")
+			)
+			(property
+				(name "Package")
+				(value "SMD_0402_1005Metric")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c37d57e-fe14-593f-a987-a9ae2f53ac8f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "PTS645SL43SMTR92 LFS")
+			(footprint "Flux:PTS645SL43SMTR92_LFS")
+			(fields
+				(field
+					(name "MPN") "SW1_1-2_3-4")
+				(field
+					(name "Manufacturer") "C&K")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Designator Prefix") "SW")
+				(field
+					(name "Role") "User Interface")
+				(field
+					(name "Part Type") "Switch")
+				(field
+					(name "Role Details") "Active-low ESP32-C6 GPIO9 BOOT button; verify ROM download entry and strap behavior during low-voltage bring-up.")
+				(field
+					(name "Footprint") "Flux:PTS645SL43SMTR92_LFS")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_19475858_6218_4442_a2d5_a97fb77a467b_e2d74a5f_8169_42ca_ad81_2b5222ab7519_531f0782")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SW1_1-2_3-4")
+			)
+			(property
+				(name "Manufacturer")
+				(value "C&K")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "SW")
+			)
+			(property
+				(name "Role")
+				(value "User Interface")
+			)
+			(property
+				(name "Part Type")
+				(value "Switch")
+			)
+			(property
+				(name "Role Details")
+				(value "Active-low ESP32-C6 GPIO9 BOOT button; verify ROM download entry and strap behavior during low-voltage bring-up.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d0cb2261-3308-52e2-8e45-beb7f9791782")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "PTS645SL43SMTR92 LFS")
+			(footprint "Flux:PTS645SL43SMTR92_LFS")
+			(fields
+				(field
+					(name "MPN") "SW1_1-2_3-4")
+				(field
+					(name "Manufacturer") "C&K")
+				(field
+					(name "Role") "User Interface")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Designator Prefix") "SW")
+				(field
+					(name "Part Type") "Switch")
+				(field
+					(name "Role Details") "Manual reset button pulls ESP32-C6 EN low.")
+				(field
+					(name "Footprint") "Flux:PTS645SL43SMTR92_LFS")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_19475858_6218_4442_a2d5_a97fb77a467b_e2d74a5f_8169_42ca_ad81_2b5222ab7519_531f0782")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SW1_1-2_3-4")
+			)
+			(property
+				(name "Manufacturer")
+				(value "C&K")
+			)
+			(property
+				(name "Role")
+				(value "User Interface")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "SW")
+			)
+			(property
+				(name "Part Type")
+				(value "Switch")
+			)
+			(property
+				(name "Role Details")
+				(value "Manual reset button pulls ESP32-C6 EN low.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9d016c0-851e-58ae-af65-3fa3ad09aa69")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "TSR 2-2433")
+			(footprint "Flux:TSR_2-2433_THT")
+			(datasheet "https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf")
+			(fields
+				(field
+					(name "MPN") "TSR 2-2433")
+				(field
+					(name "Manufacturer") "TRACO POWER")
+				(field
+					(name "Role") "Power Conversion")
+				(field
+					(name "Designator Prefix") "U")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Part Type") "Integrated Circuit")
+				(field
+					(name "Symbol Style") "Parametric")
+				(field
+					(name "Role Details") "3.3V, 2A buck regulator; input range 4.75-36V. Confirm 5V input margin, rail transients, and temperature in the assembled board.")
+				(field
+					(name "Footprint") "Flux:TSR_2-2433_THT")
+				(field
+					(name "Datasheet") "https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_27d693e5_ab46_0bfb_9844_d44c4404091a_ed461441_9729_4c51_ae43_76aab4ffa516_d08fe5db")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TSR 2-2433")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TRACO POWER")
+			)
+			(property
+				(name "Role")
+				(value "Power Conversion")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "U")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Part Type")
+				(value "Integrated Circuit")
+			)
+			(property
+				(name "Symbol Style")
+				(value "Parametric")
+			)
+			(property
+				(name "Role Details")
+				(value "3.3V, 2A buck regulator; input range 4.75-36V. Confirm 5V input margin, rail transients, and temperature in the assembled board.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e961ee55-faed-56b0-9d96-c837c281f174")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "ESP32-C6-WROOM-1-N4")
+			(footprint "Flux:footprint_53021a38c82b")
+			(datasheet "https://documentation.espressif.com/esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf")
+			(fields
+				(field
+					(name "MPN") "ESP32-C6-WROOM-1-N4")
+				(field
+					(name "Manufacturer") "Espressif Systems")
+				(field
+					(name "Symbol Style") "parametric-v1")
+				(field
+					(name "Part Type") "Module")
+				(field
+					(name "Designator Prefix") "U")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Role Details") "ESP32-C6 smart lighting controller brain; powered from 3.3V and connected to USB and LD2410C UART.")
+				(field
+					(name "Role") "Microcontroller / Wireless Module")
+				(field
+					(name "Footprint") "Flux:footprint_53021a38c82b")
+				(field
+					(name "Datasheet") "https://documentation.espressif.com/esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_e732821e_d897_48d8_bcda_71921e4deeb6_6f7d01ac_8756_4938_b970_fbae1dd916d1_d3a41f46")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-C6-WROOM-1-N4")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Espressif Systems")
+			)
+			(property
+				(name "Symbol Style")
+				(value "parametric-v1")
+			)
+			(property
+				(name "Part Type")
+				(value "Module")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "U")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Role Details")
+				(value "ESP32-C6 smart lighting controller brain; powered from 3.3V and connected to USB and LD2410C UART.")
+			)
+			(property
+				(name "Role")
+				(value "Microcontroller / Wireless Module")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "43292210-5bec-58ad-994e-d6ba4e8d6040")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "HLK-LD2410C-P")
+			(footprint "Flux:footprint_074875074a1b")
+			(datasheet "https://www.hlktech.net/index.php?id=65")
+			(fields
+				(field
+					(name "MPN") "HLK-LD2410C-P")
+				(field
+					(name "Manufacturer") "HI-LINK")
+				(field
+					(name "Role") "Presence Sensor")
+				(field
+					(name "LCSC Part Number") "C19723500")
+				(field
+					(name "Role Details") "5V-powered mmWave presence sensor with UART at 256000 baud and 3.3V OUT presence signal.")
+				(field
+					(name "Designator Prefix") "U")
+				(field
+					(name "Part Type") "Module")
+				(field
+					(name "License") "https://creativecommons.org/licenses/by/4.0/")
+				(field
+					(name "Footprint") "Flux:footprint_074875074a1b")
+				(field
+					(name "Datasheet") "https://www.hlktech.net/index.php?id=65")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Flux")
+				(part "Flux_a6a5ec6f_b890_47f1_a734_f3df829d7a7b_4e96a693_726d_4340_b5ba_3d90089a2a12_d585b66a")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "HLK-LD2410C-P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "HI-LINK")
+			)
+			(property
+				(name "Role")
+				(value "Presence Sensor")
+			)
+			(property
+				(name "LCSC Part Number")
+				(value "C19723500")
+			)
+			(property
+				(name "Role Details")
+				(value "5V-powered mmWave presence sensor with UART at 256000 baud and 3.3V OUT presence signal.")
+			)
+			(property
+				(name "Designator Prefix")
+				(value "U")
+			)
+			(property
+				(name "Part Type")
+				(value "Module")
+			)
+			(property
+				(name "License")
+				(value "https://creativecommons.org/licenses/by/4.0/")
+			)
+			(property
+				(name "Sheetname")
+				(value "Layout")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Layout.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2a3ae2a2-391d-5cd2-8c42-2e9e4ffc38e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "TXD")
+						)
+						(pin
+							(num "RXD")
+						)
+						(pin
+							(num "OUT")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "VCC")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Flux")
+			(part "Flux_00f741ff_a761_4268_a0b8_df2a05e3fed1_1ebbc480_ab28_4b1a_a3dd_c62297a40fc5_4964827e")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LTST-C170KGKT")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_14534424_585e_4330_9a7b_1ebd60f90137_84f6c206_70d7_4e1f_8684_05c6577f187a_e7c54b0f")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DB127V-5.08-2P-GN-S")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_19475858_6218_4442_a2d5_a97fb77a467b_e2d74a5f_8169_42ca_ad81_2b5222ab7519_531f0782")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "PTS645SL43SMTR92 LFS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_27d693e5_ab46_0bfb_9844_d44c4404091a_ed461441_9729_4c51_ae43_76aab4ffa516_d08fe5db")
+			(docs "https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TSR 2-2433")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VOUT")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_2caf5544_c7f0_46d0_aaf4_3d541fbfaf23_d1f3ce11_8b11_4d7a_b0a9_deb1ccb1b767_e49ebdf7")
+			(docs "https://gct.co/connector/usb4105")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "USB-C 2.0 Receptacle")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://gct.co/connector/usb4105")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "CC1")
+					(name "CC1")
+					(type "passive")
+				)
+				(pin
+					(num "CC2")
+					(name "CC2")
+					(type "passive")
+				)
+				(pin
+					(num "D+")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "D-")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SBU1")
+					(name "SBU1")
+					(type "passive")
+				)
+				(pin
+					(num "SBU2")
+					(name "SBU2")
+					(type "passive")
+				)
+				(pin
+					(num "VBUS")
+					(name "VBUS")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_46707925_236f_106b_e676_afa2757aa1d6_5d295d7a_cd41_4b00_99f7_6284ed46d945_4e5947f1")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "Generic Capacitor")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "P1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "P2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_4e5361d8_e2b5_4e78_b0b1_030ac36ee7c0_172b9ec9_691f_43c4_bff7_b7d59e4bd6f4_4563acb4")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MOV-14D471K")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_6b312ec0_8453_58d3_07b8_b2ec50303c34_f8778222_43e8_49e3_8d8b_cb64eebaed30_80f8f3c2")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "IRM-10-5")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "AC/L")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "AC/N")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "-Vout")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "+Vout")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_a6a5ec6f_b890_47f1_a734_f3df829d7a7b_4e96a693_726d_4340_b5ba_3d90089a2a12_d585b66a")
+			(docs "https://www.hlktech.net/index.php?id=65")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "HLK-LD2410C-P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.hlktech.net/index.php?id=65")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "OUT")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "RXD")
+					(name "RXD")
+					(type "passive")
+				)
+				(pin
+					(num "TXD")
+					(name "TXD")
+					(type "passive")
+				)
+				(pin
+					(num "VCC")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_b67f50a9_ae5e_10ea_9c3c_d377e2ab3b2d_6329f348_5053_4d67_ac58_403eb46ada87_e4671399")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "Generic Resistor")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "P1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "P2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_ba291490_4fc2_44b5_979b_4de0652485c6_f1d81f06_b749_4cbc_a763_dca5c6f2ce4d_6eca4e53")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "178.7017.0001")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_d5501cfe_b825_48c6_b39e_7bb90ed31fc8_e5423157_0107_45d3_91bf_992bedea2b6c_239a5e59")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "X2-104K-275VAC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Flux")
+			(part "Flux_e732821e_d897_48d8_bcda_71921e4deeb6_6f7d01ac_8756_4938_b970_fbae1dd916d1_d3a41f46")
+			(docs "https://documentation.espressif.com/esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-C6-WROOM-1-N4")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://documentation.espressif.com/esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "IO4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "IO5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "IO6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "IO7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "IO0")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "IO1")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "IO8")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "IO10")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "IO11")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "IO12")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "IO13")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "IO9")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "IO18")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "IO19")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "IO20")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "IO21")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "IO22")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "IO23")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "IO15")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "RXD0")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "TXD0")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "IO3")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "IO2")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "GND_2")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "GND_3")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "GND_4")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "GND_5")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "GND_6")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "GND_7")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "GND_8")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "GND_9")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "GND_10")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "GND_11")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Flux")
+			(uri "${KIPRJMOD}/Layout.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "3V3")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "LED1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "VOUT_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "5V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "PS1")
+				(pin "4")
+				(pinfunction "+Vout_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "VCC")
+				(pinfunction "VCC_VCC")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "AC_L_FUSED")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "MOV1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "PS1")
+				(pin "1")
+				(pinfunction "AC/L_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "AC_L_IN")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "AC_N")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "MOV1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "PS1")
+				(pin "2")
+				(pinfunction "AC/N_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "BOOT_CONFIG")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "IO9_15")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "EN_RESET")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "PS1")
+				(pin "3")
+				(pinfunction "-Vout_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "GND_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "28")
+				(pinfunction "GND_2_28")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "29")
+				(pinfunction "GND_3_29")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "30")
+				(pinfunction "GND_4_30")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "31")
+				(pinfunction "GND_5_31")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "32")
+				(pinfunction "GND_6_32")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "33")
+				(pinfunction "GND_7_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "34")
+				(pinfunction "GND_8_34")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "35")
+				(pinfunction "GND_9_35")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "36")
+				(pinfunction "GND_10_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "37")
+				(pinfunction "GND_11_37")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "PWR_LED_K")
+			(class "Default")
+			(node
+				(ref "LED1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "RADAR_OUT")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "IO6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "OUT")
+				(pinfunction "OUT_OUT")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "RADAR_RX_ESP_TX")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "RXD")
+				(pinfunction "RXD_RXD")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "RADAR_TX_ESP_RX")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "RADAR_TX_RAW")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "TXD")
+				(pinfunction "TXD_TXD")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "USB_CC1")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "CC1")
+				(pinfunction "CC1_CC1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "USB_CC2")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "CC2")
+				(pinfunction "CC2_CC2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "USB_D_N")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "D-_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "D-")
+				(pinfunction "D-_D-")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "IO12_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "USB_D_P")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "D+_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "D+")
+				(pinfunction "D+_D+")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "IO13_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "USB_VBUS_DETECT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "13")
+				(pinfunction "VBUS_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "14")
+				(pinfunction "VBUS_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "VBUS_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "VBUS")
+				(pinfunction "VBUS_VBUS")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(J2-PadSBU1)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "SBU1")
+				(pinfunction "SBU1_SBU1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(J2-PadSBU2)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "SBU2")
+				(pinfunction "SBU2_SBU2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U2-IO0-Pad8)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "IO0_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(U2-IO1-Pad9)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "IO1_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(U2-IO2-Pad27)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "27")
+				(pinfunction "IO2_27")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(U2-IO3-Pad26)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "26")
+				(pinfunction "IO3_26")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(U2-IO7-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "IO7_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(U2-IO8-Pad10)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "IO8_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(U2-IO10-Pad11)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "IO10_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(U2-IO11-Pad12)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "IO11_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(U2-IO15-Pad23)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "23")
+				(pinfunction "IO15_23")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(U2-IO18-Pad16)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "IO18_16")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(U2-IO19-Pad17)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "IO19_17")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(U2-IO20-Pad18)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "IO20_18")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(U2-IO21-Pad19)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "IO21_19")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(U2-IO22-Pad20)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "IO22_20")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(U2-IO23-Pad21)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "IO23_21")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(U2-NC-Pad22)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "22")
+				(pinfunction "NC_22")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(U2-RXD0-Pad24)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "24")
+				(pinfunction "RXD0_24")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U2-TXD0-Pad25)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "25")
+				(pinfunction "TXD0_25")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

@@ -1,29 +1,40 @@
 # Low-Voltage Simulation and Power Assessment
 
-## Executed ngspice runs
-Schematic netlist and component properties inspected. These are isolated models, not board or vendor macromodels.
+## Current scope
 
-- **EN:** 10 kΩ pull-up, 1 µF to GND, reset open, no pin loading; ideal 3.3 V rail with 1 µs rise. From ramp onset: 0.825 V at 2.87732 ms, 2.475 V at 13.8634 ms, 2.085937 V at 10 ms. Results unchanged at displayed precision at 10/5 µs maximum steps. EN thresholds at nominal rail are 0.25/0.75 × VDD; real startup must satisfy ≥50 µs rail stabilization and ≥50 µs reset-low.[^flux:cite:src_md_aed9b80f6f3caee0][^flux:cite:src_md_95a09e4019604151] Nominal time constant 10 ms; real rail ramp and effective capacitance not modeled.
-- **Power LED:** 3.3 V and actual 1 kΩ series resistor; fixed-drop assumptions 1.9/2.1/2.4 V give 1.4/1.2/0.9 mA respectively. LED datasheet inaccessible; not a guaranteed current or brightness range.
-- **Radar TX:** 1 kΩ top, 2 kΩ bottom, assumed 10 pF receiver, ideal 5 ns input edges. Radar specifies nominal 3.3 V I/O and 256 kbaud.[^flux:cite:src_page_8_the_module_io_output_level_is_3_3v_the_de_da2a17886c] IO5 settles to 2.200 V, also at bit center; rise time 15.2445/15.2471 ns at 0.5/0.25 ns maximum steps (0.017% difference). **Fails guaranteed VIH by 275 mV** at 3.3 V MCU supply, despite fast edges.[^flux:cite:src_md_aed9b80f6f3caee0] Proposed: remove shunt and use direct/series link after verifying the exact radar variant's output levels and power-off behavior, or use a buffer with verified thresholds and power-off isolation.
+This note describes the current KiCad design. The earlier HLK-PM01/AMS1117 divider calculations are superseded by the IRM-10-5, TSR 2-2433, and updated UART interface. No board-level SPICE model, thermal model, or hardware measurement has been run against this current revision.
 
-## Datasheet-based power budget and conditional LDO calculations (not SPICE)
+## Current power path
 
-HLK-PM01: 600 mA at 5 V nominal; full-load voltage 4.8–5.2 V.[^flux:cite:src_md_6a0bbe23fa1976e3][^flux:cite:src_md_cf18b9ee0597965c] Ripple ≤100 mVpp under specified test conditions, not measured on this design.[^flux:cite:src_page_6_tr_td_output_ripple_and_noise_br_mvp_p_td_608e441a85]
+`PS1` is a nominal 5 V, 2 A Mean Well IRM-10-5 isolated AC/DC module. `U1` is a TRACO TSR 2-2433 non-isolated switching regulator. Its specified input range is 4.75–36 V; its 3.3 V output is rated to 2 A. Manufacturer documentation says it has an internal input filter and does not generally require external capacitors. The board still includes C5 (10 µF) at its input and C6 (22 µF) at its output; check their effective capacitance and the rail response in the assembled layout. See the [IRM-10 specification](https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF) and the [TSR 2 datasheet](https://www.tracopower.com/sites/default/files/products/datasheets/tsr2_datasheet.pdf).
 
-| Input | Sleep / example receive / TX overlap |
-|---|---|
-| ESP32 at 3.3 V | 0.007 / 82 / 382 mA; RX/TX are datasheet peak examples, not application averages; 382 mA at 100% TX duty test, actual burst length unknown.[^flux:cite:src_md_4762346d4b1ecfb5][^flux:cite:src_md_e9f607575672f0b8] |
-| LED | 1.2 mA modeled continuously; up to 1.4 mA in simulated cases |
-| Radar at 5 V | 79 mA operating average, even while ESP sleeps if radar remains on; measured peak 129.8 mA, not a guaranteed maximum. Manufacturer recommends supply capacity >200 mA.[^flux:cite:src_page_17_performance_and_electrical_parameters_an_c1f9ec3476] |
-| AMS1117 ground current | 10 mA assumed for screening, not verified |
-| Total at 5 V | ≈90.2 / 172.2 / 523.2 mA; peak example uses 1.4 mA LED. ≈76.8 mA nameplate reserve (1.15×), before hot derating or startup. |
+The IRM-10-5 nominal output is only 0.25 V above the TSR 2-2433 minimum input. This nominal margin does not account for source tolerance, ripple, wiring drop, startup, temperature derating, or load transients. Scope U1 VIN and the 3.3 V rail while Wi-Fi transmits, the radar starts, and load changes occur. Record reset and brownout behavior.
 
-ESP recommended source capacity is ≥500 mA.[^flux:cite:src_md_ca39236639ad8386] Reserving 500 mA for the ESP and >200 mA for radar plus LED and assumed LDO current requires >711 mA; **600 mA source does not cover the combined design allocations**. Verify hot enclosed load and startup; proposed power fix is an appropriately sized isolated 5 V source and/or a 3.3 V buck. Example: at 4.8 V and assumed 85% efficiency, 501.4 mA at 3.3 V reflects ≈406 mA before radar, still >606 mA with 200 mA radar allocation; do not assume a buck alone resolves it.
+### Nameplate power screen (not a load test)
 
-- **Actual installed design values:** 5 V: 100 µF C_5V_BULK (CL31A107MQHNNNE), 10 µF C_LDO_IN (CL21A106KPFNNNE), 100 nF C_5V_HF (CL05B104KP5NNNC), nominal sum 110.1 µF. 3.3 V: C_LDO_OUT and C_MCU_BULK each 22 µF (CL21A226MQQNNNE), C_MCU_HF 100 nF (CL05B104KP5NNNC), nominal sum 44.1 µF, all ceramic. Verify effective C at DC bias, ESR and placement. HLK calls for 100–220 µF aluminum electrolytic in its output-filter recommendation; installed ceramic is not equivalent by nominal value alone.[^flux:cite:src_page_12_tr_td_c2_filter_capacitor_td_td_output_r_fc2a1e6733]
-- **Dropout:** conservative screen at 4.75 V (4.8 V minus assumed centered 50 mV ripple) gives 1.45 V gross headroom. With assumed 1.3 V dropout, only 0.15 V remains before routing/transients; fails a 0.30 V reserve target. Exact dropout and fixed-part load/current requirements unresolved. Do not count this as a verified pass.
-- **Load/thermal:** screen with P ≈ (5.2−3.3) × Iout + 5.2 × 0.010: ≈0.21 W RX example, 0.78 W sustained TX example, 1.00 W at 501.4 mA allocation. For assumed 50 °C ambient and 125 °C junction target, sustained TX requires effective θJA ≤96 °C/W; at 100 °C/W the estimate is 128 °C. This is a steady-state sensitivity, not an actual PCB thermal model or a burst temperature. Verify exact part current/thermal limits, copper attached to the VOUT tab, enclosure ambient and measured temperature; prefer a buck if dissipation is excessive.
-- **Stability hold:** AMS1117 output-cap ESR and minimum effective capacitance not verified; don't conclude stability from nominal 44.1 µF. Use the exact regulator's approved cap network or a ceramic-stable replacement and confirm with scoped load steps.
+At the TSR 2-2433 rated output, 3.3 V × 2 A = 6.6 W. Using its 91% typical efficiency gives an estimated 7.25 W input, or about 1.45 A from 5 V. Adding a conservative 0.20 A sensor supply allocation produces about 1.65 A at 5 V before other loads and transient margin. This is below the 2 A nameplate output of PS1, but it is not proof of adequate power: regulator efficiency is typical, the radar figure is a supply-capacity allowance rather than a measured load, and AC/DC derating and the final enclosure are not modeled.
 
-Pending: source exact AMS1117 ratings, stability network and LED characteristics, confirm MLCC biased C, measure startup/ripple/load steps/thermal and radar logic. No hardware tests or design edits performed.
+Measure the board’s peak and average 5 V/3.3 V currents with actual firmware, Wi-Fi traffic, radar, and cold/hot starts. Confirm the selected IRM-10-5 variant and its derating curve. Stop if the source approaches current limit, either rail leaves the component limits, the ESP resets, or either converter heats unexpectedly.
+
+## UART electrical interface
+
+The current circuit has R7 = 1 kΩ in series between LD2410C TX and ESP32-C6 RX. R6 = 2 kΩ is a shunt marked DNP. This avoids the old 1 kΩ/2 kΩ divider that produced a predicted 2.20 V high level under an assumed 3.3 V radar output. The LD2410C is treated as 3.3 V logic in this design, but the exact module revision, power-off behavior, and signal thresholds have not been measured. Scope both ends of R7 and verify 256000 baud framing before normal use. Keep R6 unpopulated unless a verified electrical need requires a different interface.
+
+## Other low-voltage items
+
+- C1 is the 100 µF 5 V rail reservoir; its effective capacitance at bias, startup behavior, ripple, and temperature must be measured. It is a ceramic part, not an aluminum electrolytic substitution claim.
+- C5/C6 are local input/output reservoirs around U1; the TSR datasheet permits capacitive load up to its specified limit, but board stability and transient quality still need measurement.
+- C7/C8 decouple the ESP32-C6 3.3 V rail. Verify placement and local return paths against the current Espressif module layout recommendations.
+- R4 and C4 form the EN reset network (10 kΩ and 1 µF). Its nominal RC time constant is 10 ms. This arithmetic does not verify rail-ramp, reset-threshold, repeated power-cycle, or brownout behavior.
+- LED current and GPIO levels depend on actual component bins and rail voltage; measure them during bring-up.
+- USB VBUS is not intended to feed the board’s 5 V rail. Confirm the isolation with a multimeter before connecting a host while powered from a bench source.
+
+## Required measurements
+
+1. With PS1 unpopulated, inject current-limited isolated 5 V at the verified secondary rail. Check 5 V, U1 input, 3.3 V, EN, and current during startup and reset.
+2. Reconnect the radar with controlled power. Measure its startup and operating current, UART TX high/low levels, UART framing, and OUT logic level.
+3. Exercise sustained and burst Wi-Fi transmissions while capturing 5 V/3.3 V droop, reset behavior, and converter temperature.
+4. Repeat over the specified operating input and temperature range after the intended enclosure and fabricator stack-up are chosen.
+5. Record instrument model, calibration status, probe setup, sample rate/bandwidth, ambient temperature, firmware/configuration, board revision, and pass limits.
+
+These tests are low-voltage only. A separate qualified mains isolation and compliance review is required before connecting AC.

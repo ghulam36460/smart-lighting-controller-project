@@ -1,0 +1,162 @@
+{
+  "Header": {
+    "GenerationSoftware": {
+      "Vendor": "KiCad",
+      "Application": "Pcbnew",
+      "Version": "10.0.8"
+    },
+    "CreationDate": "2026-12-11T22:43:43+00:00"
+  },
+  "GeneralSpecs": {
+    "ProjectId": {
+      "Name": "Layout",
+      "GUID": "4c61796f-7574-42e6-9b69-6361645f7063",
+      "Revision": "rev?"
+    },
+    "Size": {
+      "X": 160.05,
+      "Y": 100.05
+    },
+    "LayerNumber": 4,
+    "BoardThickness": 1.6,
+    "Finish": "None"
+  },
+  "DesignRules": [
+    {
+      "Layers": "Outer",
+      "PadToPad": 0.2,
+      "PadToTrack": 0.2,
+      "TrackToTrack": 0.2,
+      "MinLineWidth": 0.2,
+      "TrackToRegion": 0.35,
+      "RegionToRegion": 0.35
+    },
+    {
+      "Layers": "Inner",
+      "PadToPad": 0.2,
+      "PadToTrack": 0.2,
+      "TrackToTrack": 0.2,
+      "TrackToRegion": 0.35,
+      "RegionToRegion": 0.35
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "Path": "Layout-Top Copper.gbr",
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-Mid-Layer 1.gbr",
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-Mid-Layer 2.gbr",
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-Bottom Copper.gbr",
+      "FileFunction": "Copper,L4,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-F_Paste.gbr",
+      "FileFunction": "SolderPaste,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-B_Paste.gbr",
+      "FileFunction": "SolderPaste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-F_Silkscreen.gbr",
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-B_Silkscreen.gbr",
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "Layout-F_Mask.gbr",
+      "FileFunction": "SolderMask,Top",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "Layout-B_Mask.gbr",
+      "FileFunction": "SolderMask,Bot",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "Layout-Edge_Cuts.gbr",
+      "FileFunction": "Profile",
+      "FilePolarity": "Positive"
+    }
+  ],
+  "MaterialStackup": [
+    {
+      "Type": "Legend",
+      "Name": "silkscreen"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "solderpaste"
+    },
+    {
+      "Type": "SolderMask",
+      "Material": "Solder Mask",
+      "Name": "soldermask"
+    },
+    {
+      "Type": "Copper",
+      "Name": "Top Copper"
+    },
+    {
+      "Type": "Dielectric",
+      "Material": "Prepreg",
+      "Name": "Top Copper/Mid-Layer 1",
+      "Notes": "Type: dielectric layer 1 (from Top Copper to Mid-Layer 1)"
+    },
+    {
+      "Type": "Copper",
+      "Name": "Mid-Layer 1"
+    },
+    {
+      "Type": "Dielectric",
+      "Material": "Prepreg",
+      "Name": "Mid-Layer 1/Mid-Layer 2",
+      "Notes": "Type: dielectric layer 2 (from Mid-Layer 1 to Mid-Layer 2)"
+    },
+    {
+      "Type": "Copper",
+      "Name": "Mid-Layer 2"
+    },
+    {
+      "Type": "Dielectric",
+      "Material": "Core",
+      "Name": "Mid-Layer 2/Bottom Copper",
+      "Notes": "Type: dielectric layer 3 (from Mid-Layer 2 to Bottom Copper)"
+    },
+    {
+      "Type": "Copper",
+      "Name": "Bottom Copper"
+    },
+    {
+      "Type": "SolderMask",
+      "Material": "Solder Mask",
+      "Name": "soldermask"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "solderpaste"
+    },
+    {
+      "Type": "Legend",
+      "Name": "silkscreen"
+    }
+  ]
+}

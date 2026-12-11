@@ -148,15 +148,7 @@
         )
       )
     )
-    (fp_text reference "J_USB" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "USB-C 2.0 Receptacle" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -166,48 +158,12 @@
         )
       )
     )
-    (fp_text user "J_USB"
-      (at 0.000046759728640006015 6.364976542385523 90.00021045914974)
-      (layer F.SilkS)
-      (uuid 4b064277-7797-4fe8-966f-f708f88bc631__2940afdc-bbb9-4947-9209-c936416fcaa5)
-      (effects
-        (font
-          (face "Roboto")
-          (size 0.9881104610150316 0.9881104610150316)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start 4.499980899212028 -2.6000330587757676)
-      (end 4.4999919188273445 -1.1000330588162441)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start 4.50000955021184 1.2999669411189883)
-      (end 4.500020569827146 2.7999669410785124)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start 4.499980899212028 -2.6000330587757676)
-      (end -4.500019100545105 -2.599966941083907)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start -4.500019100545105 -2.599966941083907)
-      (end -4.500008080929788 -1.099966941124369)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
-    (fp_line
-      (start -4.4999904495453 1.300033058810849)
-      (end -4.499979429929984 2.800033058770387)
-      (layer F.SilkS)
-      (width 0.1524)
-    )
+
+
+
+
+
+
     (pad Shield thru_hole oval
       (at 4.3199999998834295 -0.00003173649208525561 90)
       (size 1 1.8)

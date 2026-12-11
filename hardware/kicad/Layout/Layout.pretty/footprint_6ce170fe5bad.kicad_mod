@@ -137,15 +137,7 @@
         )
       )
     )
-    (fp_text reference "F1" (at 0 0)
-      (layer F.SilkS) hide
-      (effects
-        (font
-          (size 1 1)
-          (thickness 0.15)
-        )
-      )
-    )
+
     (fp_text value "178.7017.0001" (at 0 0)
       (layer F.Fab) hide
       (effects
@@ -155,66 +147,15 @@
         )
       )
     )
-    (fp_text user "F1"
-      (at 6 -13.753520209047743 0)
-      (layer F.SilkS)
-      (uuid c9b8c486-ac10-4e1f-819b-e08daa02d8f3__ba291490-4fc2-44b5-979b-4de0652485c6.defaultFootprint.shapes_c6a63ad66882b816d1ec70227d076341)
-      (effects
-        (font
-          (face "Roboto")
-          (size 1.2549002854890903 1.2549002854890903)
-          (thickness 0.15)
-        )
-      )
-    )
-    (fp_line
-      (start -4.000000000000014 -29.2)
-      (end 15.999999999999993 -29.2)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 15.999999999999993 -29.2)
-      (end 15.999999999999993 -6.199999999999999)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 15.999999999999993 -6.199999999999999)
-      (end -4.000000000000014 -6.199999999999999)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -4.000000000000014 -6.199999999999999)
-      (end -4.000000000000014 -29.2)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -5.000000000000014 -30.2)
-      (end 16.999999999999993 -30.2)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 16.999999999999993 -30.2)
-      (end 16.999999999999993 2.349999999999987)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start 16.999999999999993 2.349999999999987)
-      (end -5.000000000000014 2.349999999999987)
-      (layer F.SilkS)
-      (width 0.1)
-    )
-    (fp_line
-      (start -5.000000000000014 2.349999999999987)
-      (end -5.000000000000014 -30.2)
-      (layer F.SilkS)
-      (width 0.1)
-    )
+
+
+
+
+
+
+
+
+
     (pad 1 thru_hole circle
       (at 0 0 0)
       (size 2.7 2.7)

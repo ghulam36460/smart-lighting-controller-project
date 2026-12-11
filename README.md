@@ -1,40 +1,62 @@
 # ESP32-C6 Smart Lighting Controller
 
-This repository contains the firmware starter, PCB design sources, manufacturing data, and engineering notes for an ESP32-C6 smart lighting controller with an HLK-LD2410C mmWave presence sensor.
+Firmware and four-layer KiCad design for an ESP32-C6 presence controller with an HLK-LD2410C mmWave sensor. The firmware requests light state through an HTTPS webhook; this board has no relay, triac, or other direct lamp-load output.
 
-**Readiness: prototype only; not ready to manufacture or connect to mains.** See the [production readiness report](docs/production-readiness.md) for verified and outstanding work.
+> **Engineering prototype only. Do not connect this board to mains or use it to control life-safety lighting.** KiCad DRC is clean, but the design has not been manufactured, electrically safety-reviewed, RF-validated, or tested on hardware. Current fabrication files are review candidates only.
 
-## Project contents
+## Current status
 
-| Folder | Contents |
+- Routed four-layer PCB with signals on the outer copper layers and ground pours on the inner layers.
+- KiCad 10 DRC: zero violations, zero unconnected pads, and zero footprint/schematic parity errors.
+- KiCad 10 ERC: zero errors; 152 warnings remain (141 off-grid endpoints and 11 unconnected wire endpoints). See the full report under [`hardware/manufacturing/review-candidate/`](hardware/manufacturing/review-candidate/).
+- Firmware host tests pass. A clean ESP-IDF 6.1.1 ESP32-C6 target build passes (0x32640-byte image; 80% of the 1 MiB app partition is free); this is a compile check, not device validation. See [`docs/production-readiness.md`](docs/production-readiness.md).
+- No board has been fabricated or bench-tested. No compliance or actual light-state feedback is claimed.
+
+## Repository map
+
+| Path | Contents |
 | --- | --- |
-| [`firmware/`](firmware/) | ESP-IDF C firmware starter, radar UART parser, and parser test source. |
-| [`hardware/kicad/Layout/`](hardware/kicad/Layout/) | KiCad schematic, PCB, project settings, symbol and footprint libraries, and 3D component models. Open `Layout.kicad_pro` in KiCad. |
-| [`hardware/flux-export/`](hardware/flux-export/) | Flux project data and schema with the referenced model and document assets. |
-| [`hardware/manufacturing/odbpp-export/`](hardware/manufacturing/odbpp-export/) | ODB++ manufacturing data and its fabrication drawing. |
-| [`hardware/manufacturing/gerber-export-index/`](hardware/manufacturing/gerber-export-index/) | Text index describing a Gerber export. The Gerber, drill, placement, and BOM files listed there are not included in this folder. |
-| [`hardware/exports/`](hardware/exports/) | Exported PCB layer and assembly drawings, plus the board STEP and GLB models. |
-| [`docs/`](docs/) | Project specification, schematic PDF, firmware notes, bring-up plan, and power assessment. |
+| [`firmware/`](firmware/) | ESP-IDF application, configuration menu, and host-test suite. |
+| [`hardware/kicad/Layout/`](hardware/kicad/Layout/) | Editable schematic, PCB, project settings, local symbols/footprints, and 3D models. Open `Layout.kicad_pro` in KiCad. |
+| [`hardware/manufacturing/review-candidate/`](hardware/manufacturing/review-candidate/) | Current Gerbers, Excellon drills, BOMs, placement data, drawings, STEP model, ERC/DRC reports, and SHA-256 manifest. These files are for engineering review, not fabrication release. |
+| [`hardware/manufacturing/`](hardware/manufacturing/) | Manufacturing-data guide and historical export notes. |
+| [`hardware/flux-export/`](hardware/flux-export/) | Original Flux project export. Its bundled Markdown is a historical source snapshot; the root `docs/` directory describes the current design. |
+| [`hardware/exports/`](hardware/exports/) | Earlier rendered models and drawings. Use the review-candidate exports for the current board revision. |
+| [`docs/`](docs/) | Current specification, power review, staged bring-up plan, and production-readiness gates. |
+| [`scripts/export-kicad-review-candidate.sh`](scripts/export-kicad-review-candidate.sh) | Rebuilds the review-candidate manufacturing and review outputs from the KiCad source. |
 
-The documents under `hardware/flux-export/assets/documents/` are identical copies bundled with the Flux project export so that export remains self-contained.
+## Firmware
 
-## Firmware quick start
-
-Use the current stable ESP-IDF v6.1.1 with the ESP32-C6 tools. From the repository root:
+Install ESP-IDF v6.1.1 with ESP32-C6 support, then run:
 
 ```sh
 cd firmware
 idf.py set-target esp32c6
 idf.py menuconfig
 idf.py build
-idf.py -p PORT flash monitor
+./tests/run_host_tests.sh
 ```
 
-See [`firmware/README.md`](firmware/README.md) for setup, secure network configuration, and tests. The firmware sends desired light state to an HTTPS webhook and does not implement native Zigbee control.
+The default configuration is sensor-only. Network credentials, status token, and HTTPS webhook are configured in `menuconfig`; keep the resulting `sdkconfig` and firmware binary private. Read [`firmware/README.md`](firmware/README.md) before flashing. The status API is plain HTTP and should remain on a trusted, access-controlled LAN.
 
-## Hardware safety and status
+## PCB review outputs
 
-This is an unverified prototype design. Do not connect it to mains. Follow the isolated, current-limited low-voltage bring-up steps in [`docs/selv-board-bring-up-plan.md`](docs/selv-board-bring-up-plan.md). The assessment documents unresolved power, regulator, and radar logic-level issues; no hardware validation or mains safety approval is claimed.
+The project was checked and exported with KiCad 10.0.8. With KiCad CLI installed, reproduce the candidate package by running:
 
+```sh
+./scripts/export-kicad-review-candidate.sh
+```
 
-Build output, local ESP-IDF configuration, and KiCad session files are excluded by `.gitignore` files. No license has been selected for this project yet.
+The script exits if DRC, connectivity/parity, or ERC error checks fail. ERC warnings are recorded without being hidden. A clean DRC does not establish dielectric strength, creepage, USB impedance, antenna performance, thermal behavior, or product compliance. See [`hardware/manufacturing/README.md`](hardware/manufacturing/README.md) and [`docs/production-readiness.md`](docs/production-readiness.md).
+
+## GitHub
+
+This folder is already a Git repository configured for the project remote. After reviewing the changed files, publish with the existing `main` branch:
+
+```sh
+git add -A
+git commit -m "Complete PCB review package and readiness docs"
+git push origin main
+```
+
+Build output, local ESP-IDF configuration, and KiCad session files are excluded from version control. No open-source license has been selected yet.
