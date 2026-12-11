@@ -1,0 +1,343 @@
+(footprint "Flux:footprint_7d88bb5db7e2"
+    (layer F.Cu)
+    (uuid 402e5f58-299c-4542-b624-5bfb1d1d3513)
+    (at 48.44999999998919 64.73586763671875 0)
+    (descr "Compact AC/DC board mount power module 3W 5V #CommonPartsLibrary #powersupply #ACDCconverter")
+    (path "/524597da-401b-5c66-92be-59fa08b33697")
+    (attr through_hole)
+    (property "Reference" "PS1"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "HLK-PM01"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409141600_HI-LINK-HLK-PM01_C209903.pdf"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "Compact AC/DC board mount power module 3W 5V #CommonPartsLibrary #powersupply #ACDCconverter"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "HLK-PM01"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "Hi_Link"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "ACDC"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "Converts 85-265VAC mains to isolated 5V at 600mA per datasheet."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Power Conversion"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "PS"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "PS1" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "HLK-PM01" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "PS1"
+      (at 14.68 1.3050234574427222 0)
+      (layer F.SilkS)
+      (uuid 402e5f58-299c-4542-b624-5bfb1d1d3513__c5d3c389-644b-b0f4-c967-26ce1559497f.shapes_da218aee965c6987413f21b6a28938c4)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "PS1"
+      (at -3.9399999999999977 -0.41497654255727756 0)
+      (layer F.SilkS)
+      (uuid 402e5f58-299c-4542-b624-5bfb1d1d3513__c5d3c389-644b-b0f4-c967-26ce1559497f.shapes_deb2a0402b7d3a648ab4e897c5f83817)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -2.299999999999997 12.5)
+      (end 31.7 12.5)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 31.7 12.5)
+      (end 31.7 -7.5)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -2.299999999999997 12.5)
+      (end -2.299999999999997 0.9900000000000002)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -2.299999999999997 -7.5)
+      (end 31.7 -7.5)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -1.2899999999999991 0)
+      (end -2.2900000000000134 1)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -2.2900000000000134 -1)
+      (end -1.2899999999999991 0)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -2.299999999999997 -1)
+      (end -2.299999999999997 -7.5)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -2.549999999999997 12.75)
+      (end 31.95 12.75)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start 31.95 12.75)
+      (end 31.95 -7.75)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start 31.95 -7.75)
+      (end -2.549999999999997 -7.75)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start -2.549999999999997 -7.75)
+      (end -2.549999999999997 12.75)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start -2.3999999999999986 -7.6)
+      (end -2.3999999999999986 12.6)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start -2.3999999999999986 12.6)
+      (end 31.8 12.6)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start 31.8 12.6)
+      (end 31.8 -7.6)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start 31.8 -7.6)
+      (end -2.3999999999999986 -7.6)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start -2.7900000000000134 -1)
+      (end -2.7900000000000134 1.0099999999999998)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (pad 3 thru_hole circle
+      (at 29.4 -5.199999999999999 0)
+      (size 2.3 2.3)
+      (drill 1
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 13 "GND")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 2 thru_hole circle
+      (at 0 5 0)
+      (size 2.3 2.3)
+      (drill 1
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 8 "AC_N")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 1 thru_hole rect
+      (at 0 0 0)
+      (size 2.3 2)
+      (drill 1
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 18 "AC_L_FUSED")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 4 thru_hole circle
+      (at 29.4 10.2 0)
+      (size 2.3 2.3)
+      (drill 1
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 3 "5V")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/Converter_ACDC_HiLink_HLK-PMxx-b5b75f0e-e535-8858-0bb7-4cea9d79356d.step"
+      (offset
+        (xyz 14.8 -2.5 2)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz -90 0 0)
+      )
+    )
+  )

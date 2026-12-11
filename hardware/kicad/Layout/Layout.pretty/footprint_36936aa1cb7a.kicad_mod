@@ -1,0 +1,271 @@
+(footprint "Flux:footprint_36936aa1cb7a"
+    (layer F.Cu)
+    (uuid 3630424b-ed55-431b-b2b5-df6527066675)
+    (at 128.64999999998918 48.73586763671875 0)
+    (descr "A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. \n\nSave precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.\n\nStandard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF\n1.1pF, 11pF, 110pF, 1100pF\n1.2pF, 12pF, 120pF, 1200pF\n1.3pF, 13pF, 130pF, 1300pF\n1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF\n1.6pF, 16pF, 160pF, 1600pF\n1.8pF, 18pF, 180pF, 1800pF\n2.0pF, 20pF, 200pF, 2000pF\n2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF\n2.4pF, 24pF, 240pF, 2400pF\n2.7pF, 27pF, 270pF, 2700pF\n3.0pF, 30pF, 300pF, 3000pF\n3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF\n3.6pF, 36pF, 360pF, 3600pF\n3.9pF, 39pF, 390pF, 3900pF\n4.3pF, 43pF, 430pF, 4300pF\n4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF\n5.1pF, 51pF, 510pF, 5100pF\n5.6pF, 56pF, 560pF, 5600pF\n6.2pF, 62pF, 620pF, 6200pF\n6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF\n7.5pF, 75pF, 750pF, 7500pF\n8.2pF, 82pF, 820pF, 8200pF\n9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary")
+    (path "/6fec0d7c-8235-5793-b7a8-a333e9b2a270")
+    (attr smd)
+    (property "Reference" "C_5V_HF"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "100nF"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. \n\nSave precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.\n\nStandard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF\n1.1pF, 11pF, 110pF, 1100pF\n1.2pF, 12pF, 120pF, 1200pF\n1.3pF, 13pF, 130pF, 1300pF\n1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF\n1.6pF, 16pF, 160pF, 1600pF\n1.8pF, 18pF, 180pF, 1800pF\n2.0pF, 20pF, 200pF, 2000pF\n2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF\n2.4pF, 24pF, 240pF, 2400pF\n2.7pF, 27pF, 270pF, 2700pF\n3.0pF, 30pF, 300pF, 3000pF\n3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF\n3.6pF, 36pF, 360pF, 3600pF\n3.9pF, 39pF, 390pF, 3900pF\n4.3pF, 43pF, 430pF, 4300pF\n4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF\n5.1pF, 51pF, 510pF, 5100pF\n5.6pF, 56pF, 560pF, 5600pF\n6.2pF, 62pF, 620pF, 6200pF\n6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF\n7.5pF, 75pF, 750pF, 7500pF\n8.2pF, 82pF, 820pF, 8200pF\n9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "CL05B104KP5NNNC"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "Samsung Electro-Mechanics"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Voltage Rating" "10V"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Package" "SMD_0402_1005Metric"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Tolerance" "%"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Decoupling"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Allow Substitutes" "Yes"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "C"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "Non-Polarized Capacitor"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "100nF 5V rail high-frequency bypass at HLK-PM01 output / sensor input."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Capacitance" "100nF"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "C_5V_HF" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "100nF" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "100nF"
+      (at 0 1.2950234574427242 0)
+      (layer F.SilkS)
+      (uuid 3630424b-ed55-431b-b2b5-df6527066675__400f1db7-c03a-a15d-513d-e6da15e7a2f9.shapes_16a8d23dd47848ab995b69bc05c9ac4b)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "C_5V_HF"
+      (at 0 -1.024976542557276 0)
+      (layer F.SilkS)
+      (uuid 3630424b-ed55-431b-b2b5-df6527066675__400f1db7-c03a-a15d-513d-e6da15e7a2f9.shapes_7ca8db3eb5db57f8ac3bb1ca5b5c53ab)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -0.10780000000000456 -0.35999999999999943)
+      (end 0.10779999999999035 -0.35999999999999943)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start -0.10780000000000456 0.35999999999999943)
+      (end 0.10779999999999035 0.35999999999999943)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (pad 1 smd roundrect
+      (at -0.480000000000004 0 0)
+      (size 0.56 0.62)
+      (layers F.Cu F.Mask F.Paste)
+      (roundrect_rratio 0.0830357142857143)
+      (net 3 "5V")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 2 smd roundrect
+      (at 0.4799999999999969 0 0)
+      (size 0.56 0.62)
+      (layers F.Cu F.Mask F.Paste)
+      (roundrect_rratio 0.0830357142857143)
+      (net 13 "GND")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/3DSMD_0402_1005Metric-d919a960-746f-c955-fbea-1b7ba0394ff3.step"
+      (offset
+        (xyz 0 0 0)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz 0 0 0)
+      )
+    )
+  )

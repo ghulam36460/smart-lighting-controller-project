@@ -1,0 +1,257 @@
+(footprint "Flux:footprint_6ce170fe5bad"
+    (layer F.Cu)
+    (uuid c9b8c486-ac10-4e1f-819b-e08daa02d8f3)
+    (at 20.44999999998919 105.73586763671875 0)
+    (descr "Fuse Holder 80V 1 Circuit Blade Through Hole\n\nGeneral Description\n\nThe 178.7017.0001 is a PCB-mounted fuse holder designed for cartridge fuses, typically used in power input protection circuits. It provides a secure and reliable method for mounting and replacing fuses in electronic assemblies. This component is commonly used in industrial equipment, power supplies, and consumer electronics where overcurrent protection is required.\n\nKey Features\nDesigned for standard cartridge fuses (commonly 5x20 mm format)\nThrough-hole PCB mounting for secure mechanical stability\nReliable electrical contact with low resistance\nEasy fuse replacement and maintenance\nHigh-temperature resistant housing material\nSuitable for mains and low-voltage applications\nMechanical Characteristics\nMounting Type: Through-Hole (THT)\nFuse Size Compatibility: 5 mm x 20 mm\nOrientation: Vertical PCB mount\nHousing Material: Thermoplastic (UL94 V-0 rated)\nPin Configuration: 2-pin\nElectrical Characteristics\nRated Current: Up to 10 A (depending on fuse used)\nRated Voltage: Up to 250 VAC\nContact Resistance: Low contact resistance for efficient conduction\nInsulation Resistance: High insulation resistance\nEnvironmental Characteristics\nOperating Temperature Range: -40°C to +85°C (typical)\nStorage Temperature Range: -40°C to +85°C\nFlame Rating: UL94 V-0 compliant\nApplications\nPower supply units\nIndustrial control systems\nConsumer electronics\nBattery chargers\nAC mains protection circuits\nCompliance & Standards\nRoHS compliant\nUL recognized materials (depending on manufacturer variant)\nNotes\nEnsure compatibility with selected fuse rating and type\nObserve proper PCB layout spacing for high-voltage applications\nFollow safety standards when used in mains-powered circuits\n\n#commonpartslibrary\n#circuitprotection\n#fuseholder")
+    (path "/cb378a03-d7ce-5d42-b5ea-90b6faf73dab")
+    (attr through_hole)
+    (property "Reference" "F1"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "178.7017.0001"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.littelfuse.com/assetdocs/ato-fkh-datasheet?assetguid=52ab370f-f59e-4f6c-87fb-d18075289d4c"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "Fuse Holder 80V 1 Circuit Blade Through Hole\n\nGeneral Description\n\nThe 178.7017.0001 is a PCB-mounted fuse holder designed for cartridge fuses, typically used in power input protection circuits. It provides a secure and reliable method for mounting and replacing fuses in electronic assemblies. This component is commonly used in industrial equipment, power supplies, and consumer electronics where overcurrent protection is required.\n\nKey Features\nDesigned for standard cartridge fuses (commonly 5x20 mm format)\nThrough-hole PCB mounting for secure mechanical stability\nReliable electrical contact with low resistance\nEasy fuse replacement and maintenance\nHigh-temperature resistant housing material\nSuitable for mains and low-voltage applications\nMechanical Characteristics\nMounting Type: Through-Hole (THT)\nFuse Size Compatibility: 5 mm x 20 mm\nOrientation: Vertical PCB mount\nHousing Material: Thermoplastic (UL94 V-0 rated)\nPin Configuration: 2-pin\nElectrical Characteristics\nRated Current: Up to 10 A (depending on fuse used)\nRated Voltage: Up to 250 VAC\nContact Resistance: Low contact resistance for efficient conduction\nInsulation Resistance: High insulation resistance\nEnvironmental Characteristics\nOperating Temperature Range: -40°C to +85°C (typical)\nStorage Temperature Range: -40°C to +85°C\nFlame Rating: UL94 V-0 compliant\nApplications\nPower supply units\nIndustrial control systems\nConsumer electronics\nBattery chargers\nAC mains protection circuits\nCompliance & Standards\nRoHS compliant\nUL recognized materials (depending on manufacturer variant)\nNotes\nEnsure compatibility with selected fuse rating and type\nObserve proper PCB layout spacing for high-voltage applications\nFollow safety standards when used in mains-powered circuits\n\n#commonpartslibrary\n#circuitprotection\n#fuseholder"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "178.7017.0001"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "Littelfuse"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Protection"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "Circuit Protection Devices"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "Fuse holder; populate with HLK-PM01 datasheet-recommended 1A/250VAC slow-blow fuse."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "U"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "F1" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "178.7017.0001" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "F1"
+      (at 6 -13.753520209047743 0)
+      (layer F.SilkS)
+      (uuid c9b8c486-ac10-4e1f-819b-e08daa02d8f3__ba291490-4fc2-44b5-979b-4de0652485c6.defaultFootprint.shapes_c6a63ad66882b816d1ec70227d076341)
+      (effects
+        (font
+          (face "Roboto")
+          (size 1.2549002854890903 1.2549002854890903)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -4.000000000000014 -29.2)
+      (end 15.999999999999993 -29.2)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 15.999999999999993 -29.2)
+      (end 15.999999999999993 -6.199999999999999)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 15.999999999999993 -6.199999999999999)
+      (end -4.000000000000014 -6.199999999999999)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -4.000000000000014 -6.199999999999999)
+      (end -4.000000000000014 -29.2)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -5.000000000000014 -30.2)
+      (end 16.999999999999993 -30.2)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 16.999999999999993 -30.2)
+      (end 16.999999999999993 2.349999999999987)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 16.999999999999993 2.349999999999987)
+      (end -5.000000000000014 2.349999999999987)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -5.000000000000014 2.349999999999987)
+      (end -5.000000000000014 -30.2)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (pad 1 thru_hole circle
+      (at 0 0 0)
+      (size 2.7 2.7)
+      (drill 1.8
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 9 "AC_L_IN")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 2 thru_hole circle
+      (at 11.999999999999993 0 0)
+      (size 2.7 2.7)
+      (drill 1.8
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 18 "AC_L_FUSED")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/178.7017.0001-8002a624-b0b3-4e52-aebe-a9d0d2d81817.step"
+      (offset
+        (xyz 6.00000000000001 18.5 4)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz 0 0 0)
+      )
+    )
+  )

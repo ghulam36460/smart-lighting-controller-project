@@ -1,0 +1,284 @@
+(footprint "Flux:footprint_f9aec99d2a75"
+    (layer F.Cu)
+    (uuid b5a16ad7-3591-4fe0-bcc2-7f54d5f8b5f6)
+    (at 162.4499999999892 57.23586763671875 0)
+    (descr "Green 571nm LED Indication - Discrete 2V 0805 (2012 Metric) #CommonPartsLibrary #Optoelectronics #LEDIndication-Discrete #Green #SMD #LTST-C170")
+    (path "/c2f68d7c-b1f3-563f-97f3-2a5cdc37ee19")
+    (attr smd)
+    (property "Reference" "LED1"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "LTST-C170KGKT"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.pdf"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "Green 571nm LED Indication - Discrete 2V 0805 (2012 Metric) #CommonPartsLibrary #Optoelectronics #LEDIndication-Discrete #Green #SMD #LTST-C170"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "LTST-C170KGKT"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "Lite-On Inc."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "LED"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Indicator"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "LED"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "Green 0805 LED indicates 3.3V rail present through 1k current-limit resistor."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Forward Voltage" "2V"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "LED1" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "LTST-C170KGKT" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "LED1"
+      (at 0.0799999999999983 -2.148520209047742 0)
+      (layer F.SilkS)
+      (uuid b5a16ad7-3591-4fe0-bcc2-7f54d5f8b5f6__16734233-06fa-3171-1357-327a16f304b3.shapes_60913b4d51d8c6de85650761460959a9)
+      (effects
+        (font
+          (face "Roboto")
+          (size 1.2549002854890903 1.2549002854890903)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -1 -0.625)
+      (end 1 -0.625)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 1 -0.625)
+      (end 1 0.625)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start 1 0.625)
+      (end -1 0.625)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -1 0.625)
+      (end -1 -0.625)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -1 -0.20800000000000018)
+      (end -0.5830000000000126 -0.625)
+      (layer F.SilkS)
+      (width 0.1)
+    )
+    (fp_line
+      (start -1.8500000000000085 -1.1500000000000004)
+      (end 1.8499999999999943 -1.1500000000000004)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start 1.8499999999999943 -1.1500000000000004)
+      (end 1.8499999999999943 1.1500000000000004)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start 1.8499999999999943 1.1500000000000004)
+      (end -1.8500000000000085 1.1500000000000004)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start -1.8500000000000085 1.1500000000000004)
+      (end -1.8500000000000085 -1.1500000000000004)
+      (layer F.SilkS)
+      (width 0.05)
+    )
+    (fp_line
+      (start 0.8999999999999915 -1.0500000000000007)
+      (end -1.75 -1.0500000000000007)
+      (layer F.SilkS)
+      (width 0.2)
+    )
+    (fp_line
+      (start -1.75 -1.0500000000000007)
+      (end -1.75 1.0500000000000007)
+      (layer F.SilkS)
+      (width 0.2)
+    )
+    (fp_line
+      (start -1.75 1.0500000000000007)
+      (end 0.8999999999999915 1.0500000000000007)
+      (layer F.SilkS)
+      (width 0.2)
+    )
+    (pad 1 smd rect
+      (at -0.9000000000000057 0 0)
+      (size 1 1.4)
+      (layers F.Cu F.Mask F.Paste)
+      (net 15 "PWR_LED_K")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 2 smd rect
+      (at 0.8999999999999915 0 0)
+      (size 1 1.4)
+      (layers F.Cu F.Mask F.Paste)
+      (net 12 "3V3")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/LTST-C170KGKT-80af31f6-6300-4ad9-a54b-c11f24744b1f.step"
+      (offset
+        (xyz 0 0 0)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz 0 0 0)
+      )
+    )
+  )

@@ -1,0 +1,698 @@
+(footprint "Flux:footprint_d6ec2c51a2d9"
+    (layer F.Cu)
+    (uuid 9c584428-053d-4546-871b-4d24a91600ab)
+    (at 38.44999999998919 45.73586763671875 0)
+    (descr "VARISTOR 470V 4.5kA P=7.5mm\n\nThe MOV-14D471K is a 14 mm radial leaded metal-oxide varistor designed to protect electronic circuits from sudden voltage spikes such as lightning surges, switching transients, and power-line disturbances. It works by clamping high voltage surges and safely absorbing surge energy, preventing damage to sensitive components downstream.\n\nIt is commonly placed across L–N (line to neutral) in AC input stages of power supplies and appliances.\n\n⚙️ Key Features\nVaristor voltage: ~470 V (at 1 mA reference current)\nMaximum AC operating voltage: 300 VAC\nMaximum DC voltage: 385 VDC\nSurge current capability: up to 4.5 kA (8/20 µs pulse)\nEnergy absorption rating: ~125 J\nClamping voltage: ~775 V (at rated surge current)\nCapacitance: ~430 pF\nResponse time: very fast (< nanoseconds range, typical MOV behavior)\nOperating temperature: -40°C to +85°C (typical range)")
+    (path "/09b089be-47fc-5466-b49d-165452e9974b")
+    (attr through_hole)
+    (property "Reference" "MOV1"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "MOV-14D471K"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1527439.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=T1kIXgFeT1NaU1RXQFBbUlUHT1cKU1NXFVBeX1VSTlAxVlNRTlhaX1BST1NcVDsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "VARISTOR 470V 4.5kA P=7.5mm\n\nThe MOV-14D471K is a 14 mm radial leaded metal-oxide varistor designed to protect electronic circuits from sudden voltage spikes such as lightning surges, switching transients, and power-line disturbances. It works by clamping high voltage surges and safely absorbing surge energy, preventing damage to sensitive components downstream.\n\nIt is commonly placed across L–N (line to neutral) in AC input stages of power supplies and appliances.\n\n⚙️ Key Features\nVaristor voltage: ~470 V (at 1 mA reference current)\nMaximum AC operating voltage: 300 VAC\nMaximum DC voltage: 385 VDC\nSurge current capability: up to 4.5 kA (8/20 µs pulse)\nEnergy absorption rating: ~125 J\nClamping voltage: ~775 V (at rated surge current)\nCapacitance: ~430 pF\nResponse time: very fast (< nanoseconds range, typical MOV behavior)\nOperating temperature: -40°C to +85°C (typical range)"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "MOV-14D471K"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "BOURNS"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "JLCPCB Part Class" "Extended Part"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "Varistors"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "LCSC Part Number" "C1527439"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "R"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "MOV across line and neutral for surge clamping; PDF specified 14D471K though HLK datasheet reference circuit lists 10D561K."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Package or Case Code" "RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Protection"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "MOV1" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "MOV-14D471K" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "MOV1"
+      (at -0.03509999999999991 -3.6623765425572756 0)
+      (layer F.SilkS)
+      (uuid 9c584428-053d-4546-871b-4d24a91600ab__4e5361d8-e2b5-4e78-b0b1-030ac36ee7c0.defaultFootprint.shapes_9468a249eb911b4b678353e43301b60e)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start -8.219999999999999 -2.6999999999999993)
+      (end -8.221022225211328 -2.692235428646921)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.221022225211328 -2.692235428646921)
+      (end -8.224019237886473 -2.6849999999999987)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.224019237886473 -2.6849999999999987)
+      (end -8.228786796564407 -2.678786796564399)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.228786796564407 -2.678786796564399)
+      (end -8.235 -2.674019237886469)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.235 -2.674019237886469)
+      (end -8.242235428646921 -2.671022225211331)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.242235428646921 -2.671022225211331)
+      (end -8.25 -2.6700000000000017)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.25 -2.6700000000000017)
+      (end -8.257764571353071 -2.671022225211331)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.257764571353071 -2.671022225211331)
+      (end -8.265 -2.674019237886469)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.265 -2.674019237886469)
+      (end -8.271213203435593 -2.678786796564399)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.271213203435593 -2.678786796564399)
+      (end -8.275980762113527 -2.6849999999999987)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.275980762113527 -2.6849999999999987)
+      (end -8.278977774788672 -2.692235428646921)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.278977774788672 -2.692235428646921)
+      (end -8.280000000000001 -2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.280000000000001 -2.6999999999999993)
+      (end -8.278977774788672 -2.7077645713530814)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.278977774788672 -2.7077645713530814)
+      (end -8.275980762113527 -2.715)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.275980762113527 -2.715)
+      (end -8.271213203435593 -2.7212132034355996)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.271213203435593 -2.7212132034355996)
+      (end -8.265 -2.72598076211354)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.265 -2.72598076211354)
+      (end -8.257764571353071 -2.728977774788671)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.257764571353071 -2.728977774788671)
+      (end -8.25 -2.7300000000000004)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.25 -2.7300000000000004)
+      (end -8.242235428646921 -2.728977774788671)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.242235428646921 -2.728977774788671)
+      (end -8.235 -2.72598076211354)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.235 -2.72598076211354)
+      (end -8.228786796564407 -2.7212132034355996)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.228786796564407 -2.7212132034355996)
+      (end -8.224019237886473 -2.715)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.224019237886473 -2.715)
+      (end -8.221022225211328 -2.7077645713530814)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start -8.221022225211328 -2.7077645713530814)
+      (end -8.219999999999999 -2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.06)
+    )
+    (fp_line
+      (start 3.950000000000003 1.1999999999999993)
+      (end 3.943185165257823 1.251763809020499)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.943185165257823 1.251763809020499)
+      (end 3.923205080756887 1.3000000000000007)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.923205080756887 1.3000000000000007)
+      (end 3.8914213562373092 1.3414213562373085)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.8914213562373092 1.3414213562373085)
+      (end 3.8500000000000014 1.3732050807568896)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.8500000000000014 1.3732050807568896)
+      (end 3.801763809020507 1.3931851652578118)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.801763809020507 1.3931851652578118)
+      (end 3.75 1.3999999999999986)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.75 1.3999999999999986)
+      (end 3.6982361909795003 1.3931851652578118)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.6982361909795003 1.3931851652578118)
+      (end 3.650000000000013 1.3732050807568896)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.650000000000013 1.3732050807568896)
+      (end 3.6085786437626908 1.3414213562373085)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.6085786437626908 1.3414213562373085)
+      (end 3.576794919243113 1.3000000000000007)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.576794919243113 1.3000000000000007)
+      (end 3.556814834742177 1.251763809020499)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.556814834742177 1.251763809020499)
+      (end 3.549999999999997 1.1999999999999993)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.549999999999997 1.1999999999999993)
+      (end 3.556814834742177 1.1482361909794996)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.556814834742177 1.1482361909794996)
+      (end 3.576794919243113 1.1000000000000014)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.576794919243113 1.1000000000000014)
+      (end 3.6085786437626908 1.05857864376269)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.6085786437626908 1.05857864376269)
+      (end 3.650000000000013 1.026794919243109)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.650000000000013 1.026794919243109)
+      (end 3.6982361909795003 1.0068148347421904)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.6982361909795003 1.0068148347421904)
+      (end 3.75 1)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.75 1)
+      (end 3.801763809020507 1.0068148347421904)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.801763809020507 1.0068148347421904)
+      (end 3.8500000000000014 1.026794919243109)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.8500000000000014 1.026794919243109)
+      (end 3.8914213562373092 1.05857864376269)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.8914213562373092 1.05857864376269)
+      (end 3.923205080756887 1.1000000000000014)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.923205080756887 1.1000000000000014)
+      (end 3.943185165257823 1.1482361909794996)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start 3.943185165257823 1.1482361909794996)
+      (end 3.950000000000003 1.1999999999999993)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.549999999999997 -1.1999999999999993)
+      (end -3.556814834742177 -1.1482361909794996)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.556814834742177 -1.1482361909794996)
+      (end -3.576794919243113 -1.1000000000000014)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.576794919243113 -1.1000000000000014)
+      (end -3.6085786437626908 -1.05857864376269)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.6085786437626908 -1.05857864376269)
+      (end -3.6499999999999986 -1.026794919243109)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.6499999999999986 -1.026794919243109)
+      (end -3.698236190979493 -1.0068148347421904)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.698236190979493 -1.0068148347421904)
+      (end -3.749999999999993 -1)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.749999999999993 -1)
+      (end -3.8017638090204997 -1.0068148347421904)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.8017638090204997 -1.0068148347421904)
+      (end -3.849999999999987 -1.026794919243109)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.849999999999987 -1.026794919243109)
+      (end -3.8914213562373092 -1.05857864376269)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.8914213562373092 -1.05857864376269)
+      (end -3.923205080756887 -1.1000000000000014)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.923205080756887 -1.1000000000000014)
+      (end -3.943185165257823 -1.1482361909794996)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.943185165257823 -1.1482361909794996)
+      (end -3.950000000000003 -1.1999999999999993)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.950000000000003 -1.1999999999999993)
+      (end -3.943185165257823 -1.251763809020499)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.943185165257823 -1.251763809020499)
+      (end -3.923205080756887 -1.3000000000000007)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.923205080756887 -1.3000000000000007)
+      (end -3.8914213562373092 -1.3414213562373085)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.8914213562373092 -1.3414213562373085)
+      (end -3.849999999999987 -1.3732050807568896)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.849999999999987 -1.3732050807568896)
+      (end -3.8017638090204997 -1.3931851652578118)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.8017638090204997 -1.3931851652578118)
+      (end -3.749999999999993 -1.3999999999999986)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.749999999999993 -1.3999999999999986)
+      (end -3.698236190979493 -1.3931851652578118)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.698236190979493 -1.3931851652578118)
+      (end -3.6499999999999986 -1.3732050807568896)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.6499999999999986 -1.3732050807568896)
+      (end -3.6085786437626908 -1.3414213562373085)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.6085786437626908 -1.3414213562373085)
+      (end -3.576794919243113 -1.3000000000000007)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.576794919243113 -1.3000000000000007)
+      (end -3.556814834742177 -1.251763809020499)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -3.556814834742177 -1.251763809020499)
+      (end -3.549999999999997 -1.1999999999999993)
+      (layer F.SilkS)
+      (width 0.4)
+    )
+    (fp_line
+      (start -8.299999999999997 -2.6999999999999993)
+      (end 8.299999999999997 -2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.25)
+    )
+    (fp_line
+      (start 8.299999999999997 -2.6999999999999993)
+      (end 8.299999999999997 2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.25)
+    )
+    (fp_line
+      (start 8.299999999999997 2.6999999999999993)
+      (end -8.299999999999997 2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.25)
+    )
+    (fp_line
+      (start -8.299999999999997 2.6999999999999993)
+      (end -8.299999999999997 -2.6999999999999993)
+      (layer F.SilkS)
+      (width 0.25)
+    )
+    (pad 2 thru_hole circle
+      (at 3.75 1.1999999999999993 0)
+      (size 1.8 1.8)
+      (drill 1.1999
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 8 "AC_N")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 1 thru_hole circle
+      (at -3.749999999999993 -1.1999999999999993 0)
+      (size 1.8 1.8)
+      (drill 1.1999
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 18 "AC_L_FUSED")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (clearance 2.5)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/MOV-14D471K-MOV-14D471K.3dshapes-RES-TH_L16.5-W5.4-H20.0-P7.50-D0.8-S2.80-06f24b0e-eeee-4e01-a0f4-5a188c667d35.step"
+      (offset
+        (xyz 0 0 0)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz 0 0 0)
+      )
+    )
+  )

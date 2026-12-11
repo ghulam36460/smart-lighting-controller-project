@@ -1,0 +1,11 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# KiCad local state, locks, and automatic backups
+**/*.kicad_prl
+**/*.lck
+**/*-backups/
+**/*-autosave*

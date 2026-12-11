@@ -1,0 +1,256 @@
+(footprint "Flux:footprint_ec139a13dc98"
+    (layer F.Cu)
+    (uuid e82002e7-e5e2-4c61-b98c-ee8ace6fc9ae)
+    (at 138.4499999999892 45.73586763671875 0)
+    (descr "1A 8mA 1.3V@800mA Fixed 3.3V~3.3V Positive 1 18V SOT-223 Linear Voltage Regulators (LDO) ROHS #CommonPartsLibrary #IntegratedCircuit #PowerManagement #LinearRegulator #VoltageRegulator ")
+    (path "/e961ee55-faed-56b0-9d96-c837c281f174")
+    (attr smd)
+    (property "Reference" "U_LDO"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "AMS1117-3.3"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "1A 8mA 1.3V@800mA Fixed 3.3V~3.3V Positive 1 18V SOT-223 Linear Voltage Regulators (LDO) ROHS #CommonPartsLibrary #IntegratedCircuit #PowerManagement #LinearRegulator #VoltageRegulator "
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "AMS1117-3.3"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "AMS "
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Power Conversion"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "U"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "Integrated Circuit"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Symbol Style" "Parametric"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "Generates the 3.3V rail from the HLK-PM01 5V rail; requires 10uF input and 22uF output capacitors."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "U_LDO" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "AMS1117-3.3" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "U_LDO"
+      (at 0 -4.3649765425572795 0)
+      (layer F.SilkS)
+      (uuid e82002e7-e5e2-4c61-b98c-ee8ace6fc9ae__dba3d556-d33e-7324-0bad-578ea5904d60.shapes_e46466ff6d543094df2059372f558a4c)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_line
+      (start 1.9099999999999966 3.41)
+      (end 1.9099999999999966 2.1499999999999986)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start 1.9099999999999966 -3.41)
+      (end 1.9099999999999966 -2.1499999999999986)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start -1.8499999999999872 3.41)
+      (end 1.9099999999999966 3.41)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (fp_line
+      (start -4.100000000000001 -3.41)
+      (end 1.9099999999999966 -3.41)
+      (layer F.SilkS)
+      (width 0.12)
+    )
+    (pad 2 smd rect
+      (at -3.1499999999999986 0 0)
+      (size 2 1.5)
+      (layers F.Cu F.Mask F.Paste)
+      (net 12 "3V3")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 3 smd rect
+      (at -3.1499999999999986 2.3000000000000007 0)
+      (size 2 1.5)
+      (layers F.Cu F.Mask F.Paste)
+      (net 3 "5V")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 1 smd rect
+      (at -3.1499999999999986 -2.3000000000000007 0)
+      (size 2 1.5)
+      (layers F.Cu F.Mask F.Paste)
+      (net 13 "GND")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad 4 smd rect
+      (at 3.1499999999999986 0 0)
+      (size 2 3.8)
+      (layers F.Cu F.Mask F.Paste)
+      (net 12 "3V3")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (model "${KIPRJMOD}/3dmodels/SOT-223-3D-482129cd-f5aa-dad7-09d2-b619c74e70ed.step"
+      (offset
+        (xyz 0 0 0)
+      )
+      (scale
+        (xyz 1 1 1)
+      )
+      (rotate
+        (xyz 0 0 0)
+      )
+    )
+  )

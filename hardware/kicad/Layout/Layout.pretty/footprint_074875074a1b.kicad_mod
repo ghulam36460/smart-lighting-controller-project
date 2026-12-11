@@ -1,0 +1,271 @@
+(footprint "Flux:footprint_074875074a1b"
+    (layer F.Cu)
+    (uuid e3495b7f-d468-44f7-8d02-1b7c8420ff1d)
+    (at 133.4499999999892 27.73586763671875 0)
+    (descr "SMD,22x16mm Sensor Evaluation Boards ROHS #Module #part #Sensor-board")
+    (path "/2a3ae2a2-391d-5cd2-8c42-2e9e4ffc38e6")
+    (attr through_hole)
+    (property "Reference" "U_RADAR"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Value" "HLK-LD2410C-P"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C19723500.pdf"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Description" "SMD,22x16mm Sensor Evaluation Boards ROHS #Module #part #Sensor-board"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Part Number" "HLK-LD2410C-P"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Manufacturer Name" "HI-LINK"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role" "Presence Sensor"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Datasheet URL" ""
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "LCSC Part Number" "C19723500"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Role Details" "5V-powered mmWave presence sensor with UART at 256000 baud and 3.3V OUT presence signal."
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Designator Prefix" "U"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "Part Type" "Module"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (property "License" "https://creativecommons.org/licenses/by/4.0/"
+      (at 0 0)
+      (layer F.Fab)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text reference "U_RADAR" (at 0 0)
+      (layer F.SilkS) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text value "HLK-LD2410C-P" (at 0 0)
+      (layer F.Fab) hide
+      (effects
+        (font
+          (size 1 1)
+          (thickness 0.15)
+        )
+      )
+    )
+    (fp_text user "U_RADAR"
+      (at -0.9247000000000014 -3.458676542557278 0)
+      (layer F.SilkS)
+      (uuid e3495b7f-d468-44f7-8d02-1b7c8420ff1d__35538411-0837-499f-a894-f14f19fec686)
+      (effects
+        (font
+          (face "Roboto")
+          (size 0.9881104610150316 0.9881104610150316)
+          (thickness 0.15)
+        )
+        (justify left)
+      )
+    )
+    (fp_line
+      (start -11 13.46)
+      (end 10.999999999999993 13.46)
+      (layer F.SilkS)
+      (width 0.1524)
+    )
+    (fp_line
+      (start 10.999999999999993 -2.5400000000000134)
+      (end -11 -2.5400000000000134)
+      (layer F.SilkS)
+      (width 0.1524)
+    )
+    (fp_line
+      (start -11 -2.5400000000000134)
+      (end -11 13.46)
+      (layer F.SilkS)
+      (width 0.1524)
+    )
+    (fp_line
+      (start 10.999999999999993 13.46)
+      (end 10.999999999999993 -2.5400000000000134)
+      (layer F.SilkS)
+      (width 0.1524)
+    )
+    (pad VCC thru_hole circle
+      (at 5.079999999999998 0 0)
+      (size 2 2)
+      (drill 1.3
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 3 "5V")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad RXD thru_hole circle
+      (at -2.5400000000000134 0 0)
+      (size 2 2)
+      (drill 1.3
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 14 "RADAR_RX_ESP_TX")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad GND thru_hole circle
+      (at 2.539999999999999 0 0)
+      (size 2 2)
+      (drill 1.3
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 13 "GND")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad OUT thru_hole circle
+      (at 0 0 0)
+      (size 2 2)
+      (drill 1.3
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 2 "RADAR_OUT")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+    (pad TXD thru_hole rect
+      (at -5.0800000000000125 0 0)
+      (size 2 2)
+      (drill 1.3
+        (offset 0 0)
+      )
+      (layers F.Cu In1.Cu In2.Cu B.Cu F.Mask B.Mask F.Paste B.Paste)
+      (net 16 "RADAR_TX_RAW")
+      (solder_mask_margin 0)
+      (solder_paste_margin 0)
+      (zone_connect 2)
+      (thermal_bridge_width 0.381)
+    )
+  )

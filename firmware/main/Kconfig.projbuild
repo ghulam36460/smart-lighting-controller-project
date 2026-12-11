@@ -1,0 +1,11 @@
+menu "Smart lighting"
+config LIGHT_WIFI_SSID
+    string "2.4 GHz Wi-Fi SSID (empty disables network)"
+    default ""
+config LIGHT_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+config LIGHT_WEBHOOK
+    string "Trusted LAN HTTP webhook URL (empty disables delivery)"
+    default ""
+endmenu

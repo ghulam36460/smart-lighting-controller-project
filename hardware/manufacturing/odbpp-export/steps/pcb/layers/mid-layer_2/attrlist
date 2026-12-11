@@ -1,0 +1,3 @@
+.layer_dielectric=0.03
+.copper_weight=35.0
+.material=copper

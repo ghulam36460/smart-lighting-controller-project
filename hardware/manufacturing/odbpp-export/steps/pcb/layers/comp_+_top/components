@@ -1,0 +1,1063 @@
+UNITS=MM
+
+#
+#Feature attribute names
+#
+@0 .comp_mount_type
+
+#
+#Feature attribute text strings
+#
+# CMP 0
+CMP 0 162.45 -54.24 0 N R_LED _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-071KL'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '1kΩ'
+PRP Role 'Current Limiting'
+PRP Role_Details 'Limits green power LED current from the 3.3V rail.'
+PRP Tolerance '1%'
+PRP Value '1kΩ'
+PRP Voltage_Rating 'V'
+TOP 0 162.96 -54.24 0.0 N 8 0 P2
+TOP 1 161.94 -54.24 0.0 N 9 0 P1
+#
+# CMP 1
+CMP 1 146.85 -20.90 90.0 N C_MCU_HF _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '100nF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL05B104KP5NNNC'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Decoupling'
+PRP Role_Details '100nF ESP32-C6 high-frequency decoupling near 3V3 pin.'
+PRP Tolerance '%'
+PRP Value '100nF'
+PRP Voltage_Rating '10V'
+TOP 0 146.85 -21.38 270.0 N 1 0 P1
+TOP 1 146.85 -20.42 270.0 N 8 1 P2
+#
+# CMP 2
+CMP 2 150.95 -43.44 0 N SW_RESET _PTS645SL43SMTR92_LFS ;0=1
+PRP Datasheet 'https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39'
+PRP Datasheet_URL ''
+PRP Description 'Tactile Switch SPST-NO Top Actuated Surface Mount Generic Pushbutton #CommonPartsLibrary #Switch'
+PRP Designator_Prefix 'SW'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'C&K'
+PRP Manufacturer_Part_Number 'SW1_1-2_3-4'
+PRP Part_Type 'Switch'
+PRP Role 'User Interface'
+PRP Role_Details 'Manual reset button pulls ESP32-C6 EN low.'
+PRP Value 'PTS645SL43SMTR92 LFS'
+TOP 0 147.10 -45.69 0.0 N 8 2 3
+TOP 1 154.80 -41.19 0.0 N 7 0 2
+TOP 2 147.10 -41.19 0.0 N 7 1 1
+TOP 3 154.80 -45.69 0.0 N 8 3 4
+#
+# CMP 3
+CMP 3 128.65 -48.74 0 N C_5V_HF _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '100nF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL05B104KP5NNNC'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Decoupling'
+PRP Role_Details '100nF 5V rail high-frequency bypass at HLK-PM01 output / sensor input.'
+PRP Tolerance '%'
+PRP Value '100nF'
+PRP Voltage_Rating '10V'
+TOP 0 128.17 -48.74 0.0 N 2 0 P1
+TOP 1 129.13 -48.74 0.0 N 8 4 P2
+#
+# CMP 4
+CMP 4 48.45 -64.74 0 N PS1 _HLK-PM01 ;0=2
+PRP Datasheet 'https://www.lcsc.com/datasheet/lcsc_datasheet_2409141600_HI-LINK-HLK-PM01_C209903.pdf'
+PRP Datasheet_URL ''
+PRP Description 'Compact AC/DC board mount power module 3W 5V #CommonPartsLibrary #powersupply #ACDCconverter'
+PRP Designator_Prefix 'PS'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'Hi_Link'
+PRP Manufacturer_Part_Number 'HLK-PM01'
+PRP Part_Type 'ACDC'
+PRP Role 'Power Conversion'
+PRP Role_Details 'Converts 85-265VAC mains to isolated 5V at 600mA per datasheet.'
+PRP Value 'HLK-PM01'
+TOP 0 77.85 -59.54 0.0 N 8 5 -Vout
+TOP 1 48.45 -69.74 0.0 N 5 0 AC/N
+TOP 2 48.45 -64.74 0.0 N 3 0 AC/L
+TOP 3 77.85 -74.94 0.0 N 2 1 +Vout
+#
+# CMP 5
+CMP 5 158.45 -25.85 0 N U_MCU _ESP32-C6-WROOM-1-N4 ;0=1
+PRP Datasheet 'https://www.espressif.com/sites/default/files/documentation/esp32-c6-wroom-1-wroom-1u_datasheet_en.pdf'
+PRP Datasheet_URL ''
+PRP Description '802.15.4 Bluetooth, Wi-Fi Bluetooth v5.0, ZigBee® Transceiver Module 2.4GHz PCB Trace Surface Mount 
+The ESP32-C6-WROOM-1-N4 is based on the ESP32-C6 single-core RISC-V microcontroller, integrating advanced wireless standards and secure connectivity in a small module format.
+It is designed for next-generation IoT devices that require Wi-Fi 6 efficiency, mesh networking, and Bluetooth Low Energy support. 
+Processor: 32-bit RISC-V single-core CPU (up to 160 MHz)
+Wireless Connectivity:
+Wi-Fi 6 (802.11ax, 2.4 GHz)
+Bluetooth LE 5.0
+IEEE 802.15.4 (Thread / Zigbee support)
+Memory (N4 variant):
+4 MB Flash
+Security:
+Secure boot
+Flash encryption
+Cryptographic hardware acceleration
+#commonpartslibrary
+#rf
+#wireless
+#transceiver
+#module
+#zigbee'
+PRP Designator_Prefix 'U'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'Espressif Systems'
+PRP Manufacturer_Part_Number 'ESP32-C6-WROOM-1-N4'
+PRP Part_Type 'Module'
+PRP Role 'Microcontroller / Wireless Module'
+PRP Role_Details 'ESP32-C6 smart lighting controller brain; powered from 3.3V and connected to USB and LD2410C UART.'
+PRP Symbol_Style 'parametric-v1'
+PRP Value 'ESP32-C6-WROOM-1-N4'
+TOP 0 167.20 -29.48 270.0 N 0 0 IO23
+TOP 1 149.70 -25.67 270.0 N 12 0 IO5
+TOP 2 167.20 -25.67 270.0 N 0 1 RXD0
+TOP 3 167.20 -21.86 270.0 N 0 2 IO2
+TOP 4 149.70 -37.10 270.0 N 17 0 IO13
+TOP 5 149.70 -35.83 270.0 N 16 0 IO12
+TOP 6 158.19 -26.31 270.0 N 8 6 GND_10
+TOP 7 158.19 -27.56 270.0 N 8 7 GND_9
+TOP 8 156.94 -25.06 270.0 N 8 8 GND_4
+TOP 9 156.94 -27.56 270.0 N 8 9 GND_8
+TOP 10 149.70 -34.56 270.0 N 0 3 IO11
+TOP 11 167.20 -34.56 270.0 N 0 4 IO19
+TOP 12 156.94 -26.31 270.0 N 8 10 GND_3
+TOP 13 155.69 -26.31 270.0 N 8 11 GND_6
+TOP 14 167.20 -28.21 270.0 N 0 5 NC
+TOP 15 167.20 -30.75 270.0 N 0 6 IO22
+TOP 16 155.69 -27.56 270.0 N 8 12 GND_7
+TOP 17 167.20 -23.13 270.0 N 0 7 IO3
+TOP 18 149.70 -26.94 270.0 N 10 0 IO6
+TOP 19 149.70 -29.48 270.0 N 0 8 IO0
+TOP 20 149.70 -21.86 270.0 N 1 1 3V3
+TOP 21 149.70 -23.13 270.0 N 7 2 EN
+TOP 22 149.70 -30.75 270.0 N 0 9 IO1
+TOP 23 149.70 -24.40 270.0 N 11 0 IO4
+TOP 24 167.20 -32.02 270.0 N 0 10 IO21
+TOP 25 167.20 -24.40 270.0 N 0 11 TXD0
+TOP 26 167.20 -20.59 270.0 N 8 13 GND_2
+TOP 27 167.20 -37.10 270.0 N 6 0 IO9
+TOP 28 167.20 -26.94 270.0 N 0 12 IO15
+TOP 29 158.19 -25.06 270.0 N 8 14 GND_11
+TOP 30 149.70 -20.59 270.0 N 8 15 GND_1
+TOP 31 167.20 -33.29 270.0 N 0 13 IO20
+TOP 32 149.70 -33.29 270.0 N 0 14 IO10
+TOP 33 155.69 -25.06 270.0 N 8 16 GND_5
+TOP 34 149.70 -32.02 270.0 N 0 15 IO8
+TOP 35 149.70 -28.21 270.0 N 0 16 IO7
+TOP 36 167.20 -35.83 270.0 N 0 17 IO18
+#
+# CMP 6
+CMP 6 146.45 -28.94 0 N R_UART_TOP _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-071KL'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '1kΩ'
+PRP Role 'Voltage Division'
+PRP Role_Details 'Top resistor of conservative divider from LD2410C UART TX to ESP32 RX.'
+PRP Tolerance '1%'
+PRP Value '1kΩ'
+PRP Voltage_Rating 'V'
+TOP 0 146.96 -28.94 0.0 N 12 1 P2
+TOP 1 145.94 -28.94 0.0 N 13 0 P1
+#
+# CMP 7
+CMP 7 167.70 -44.94 90.0 N J_USB _USB-C_2.0_Receptacle ;0=1
+PRP Datasheet 'https://gct.co/files/drawings/usb4105.pdf'
+PRP Datasheet_URL ''
+PRP Description 'USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle'
+PRP Designator_Prefix 'J'
+PRP Manufacturer_Name 'GTC'
+PRP Manufacturer_Part_Number 'USB4105-GF-A'
+PRP Part_Type 'USB C'
+PRP Purchase_Url ''
+PRP Role 'Connector'
+PRP Role_Details 'USB-C 2.0 connector for ESP32-C6 native USB Serial/JTAG; configured as sink with CC pull-downs.'
+PRP Symbol_Style 'parametric-v1'
+PRP Value 'USB-C 2.0 Receptacle'
+TOP 0 167.70 -49.26 270.0 N 0 18 Shield
+TOP 1 163.52 -49.26 270.0 N 0 19 Shield
+TOP 2 167.70 -40.62 270.0 N 0 20 Shield
+TOP 3 164.02 -47.83 270.0 N 0 21 NPTH3
+TOP 4 164.02 -42.05 270.0 N 0 22 NPTH4
+TOP 5 163.52 -40.62 270.0 N 0 23 Shield
+TOP 6 162.94 -46.69 270.0 N 0 24 SBU2
+TOP 7 162.94 -48.29 270.0 N 8 17 GND
+TOP 8 162.94 -47.49 270.0 N 18 0 VBUS
+TOP 9 162.94 -41.59 270.0 N 8 18 GND
+TOP 10 162.94 -42.39 270.0 N 18 1 VBUS
+TOP 11 162.94 -45.69 270.0 N 16 1 D-
+TOP 12 162.94 -41.89 270.0 N 8 19 GND
+TOP 13 162.94 -47.99 270.0 N 8 20 GND
+TOP 14 162.94 -44.69 270.0 N 16 2 D-
+TOP 15 162.94 -46.19 270.0 N 14 0 CC1
+TOP 16 162.94 -47.19 270.0 N 18 2 VBUS
+TOP 17 162.94 -44.19 270.0 N 17 1 D+
+TOP 18 162.94 -42.69 270.0 N 18 3 VBUS
+TOP 19 162.94 -45.19 270.0 N 17 2 D+
+TOP 20 162.94 -43.69 270.0 N 0 25 SBU1
+TOP 21 162.94 -43.19 270.0 N 15 0 CC2
+#
+# CMP 8
+CMP 8 146.45 -23.84 90.0 N C_MCU_BULK _SMD_0805_2012Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '22uF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL21A226MQQNNNE'
+PRP Package 'SMD_0805_2012Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Bulk'
+PRP Role_Details 'ESP32-C6 3.3V bulk capacitor per Espressif peripheral schematic C1 22uF.'
+PRP Tolerance '%'
+PRP Value '22uF'
+PRP Voltage_Rating '10V'
+TOP 0 146.45 -24.79 270.0 N 1 2 P1
+TOP 1 146.45 -22.89 270.0 N 8 21 P2
+#
+# CMP 9
+CMP 9 145.95 -26.84 90.0 N R_EN _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-0710KL'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '0.01MΩ'
+PRP Role 'Pull Up / Down'
+PRP Role_Details '10k pull-up for ESP32-C6 EN pin.'
+PRP Tolerance '1%'
+PRP Value '0.01MΩ'
+PRP Voltage_Rating 'V'
+TOP 0 145.95 -26.33 270.0 N 7 3 P2
+TOP 1 145.95 -27.35 270.0 N 1 3 P1
+#
+# CMP 10
+CMP 10 158.95 -51.14 0 N R_CC2 _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-075K1L'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '5.1kΩ'
+PRP Role 'Pull Up / Down'
+PRP Role_Details '5.1k USB-C CC2 sink pull-down.'
+PRP Tolerance '1%'
+PRP Value '5.1kΩ'
+PRP Voltage_Rating 'V'
+TOP 0 159.46 -51.14 0.0 N 8 22 P2
+TOP 1 158.44 -51.14 0.0 N 15 1 P1
+#
+# CMP 11
+CMP 11 132.25 -45.14 90.0 N C_LDO_OUT _SMD_0805_2012Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '22uF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL21A226MQQNNNE'
+PRP Package 'SMD_0805_2012Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Decoupling'
+PRP Role_Details '22uF output capacitor required for AMS1117 stability; place close to VOUT.'
+PRP Tolerance '%'
+PRP Value '22uF'
+PRP Voltage_Rating '10V'
+TOP 0 132.25 -46.09 270.0 N 1 4 P1
+TOP 1 132.25 -44.19 270.0 N 8 23 P2
+#
+# CMP 12
+CMP 12 143.45 -23.84 0 N C_EN _SMD_0603_1608Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '1uF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL10B105KO8NNNC'
+PRP Package 'SMD_0603_1608Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Timing'
+PRP Role_Details 'EN RC delay capacitor; Espressif suggests 10k and usually 1uF.'
+PRP Tolerance '%'
+PRP Value '1uF'
+PRP Voltage_Rating '10V'
+TOP 0 142.67 -23.84 0.0 N 7 4 P1
+TOP 1 144.22 -23.84 0.0 N 8 24 P2
+#
+# CMP 13
+CMP 13 15.20 -59.74 270.0 N J_AC _DB127V-5.08-2P-GN-S ;0=2
+PRP Datasheet 'https://www.lcsc.com/datasheet/C3018698.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=ElhbUlFSRlUNBF0CQlQIBQBUFFILBFEAQVVWUgZWE1gxVlNRQVVdVFRSQ1daVDsOAxUeFF5JWBYZEEoBGA4JCwFIFA4DSA%3D%3D'
+PRP Datasheet_URL ''
+PRP Description 'Through Hole,P=5.08mm
+2 Position Wire to Board Terminal Block Horizontal with Board 0.200" (5.08mm) Through Hole
+2-pin 5.08mm terminal block
+borner'
+PRP Designator_Prefix 'J'
+PRP Manufacturer_Name 'DORABO'
+PRP Manufacturer_Part_Number 'DB127V-5.08-2P-GN-S'
+PRP Part_Type 'Connector'
+PRP Role 'Connector'
+PRP Role_Details '2-position screw terminal for AC mains line and neutral input; must observe mains safety spacing.'
+PRP Value 'DB127V-5.08-2P-GN-S'
+TOP 0 15.20 -64.82 90.0 N 5 1 2
+TOP 1 15.20 -59.74 90.0 N 4 0 1
+#
+# CMP 14
+CMP 14 38.45 -45.74 0 N MOV1 _RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80 ;0=2
+PRP Datasheet 'https://www.lcsc.com/datasheet/C1527439.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=T1kIXgFeT1NaU1RXQFBbUlUHT1cKU1NXFVBeX1VSTlAxVlNRTlhaX1BST1NcVDsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D'
+PRP Datasheet_URL ''
+PRP Description 'VARISTOR 470V 4.5kA P=7.5mm
+
+The MOV-14D471K is a 14 mm radial leaded metal-oxide varistor designed to protect electronic circuits from sudden voltage spikes such as lightning surges, switching transients, and power-line disturbances. It works by clamping high voltage surges and safely absorbing surge energy, preventing damage to sensitive components downstream.
+
+It is commonly placed across L–N (line to neutral) in AC input stages of power supplies and appliances.
+
+⚙️ Key Features
+Varistor voltage: ~470 V (at 1 mA reference current)
+Maximum AC operating voltage: 300 VAC
+Maximum DC voltage: 385 VDC
+Surge current capability: up to 4.5 kA (8/20 µs pulse)
+Energy absorption rating: ~125 J
+Clamping voltage: ~775 V (at rated surge current)
+Capacitance: ~430 pF
+Response time: very fast (< nanoseconds range, typical MOV behavior)
+Operating temperature: -40°C to +85°C (typical range)'
+PRP Designator_Prefix 'R'
+PRP JLCPCB_Part_Class 'Extended Part'
+PRP LCSC_Part_Number 'C1527439'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'BOURNS'
+PRP Manufacturer_Part_Number 'MOV-14D471K'
+PRP Package_or_Case_Code 'RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80'
+PRP Part_Type 'Varistors'
+PRP Role 'Protection'
+PRP Role_Details 'MOV across line and neutral for surge clamping; PDF specified 14D471K though HLK datasheet reference circuit lists 10D561K.'
+PRP Value 'MOV-14D471K'
+TOP 0 42.20 -46.94 0.0 N 5 2 2
+TOP 1 34.70 -44.54 0.0 N 3 1 1
+#
+# CMP 15
+CMP 15 151.45 -53.74 0 N SW_BOOT _PTS645SL43SMTR92_LFS ;0=1
+PRP Datasheet 'https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39'
+PRP Datasheet_URL ''
+PRP Description 'Tactile Switch SPST-NO Top Actuated Surface Mount Generic Pushbutton #CommonPartsLibrary #Switch'
+PRP Designator_Prefix 'SW'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'C&K'
+PRP Manufacturer_Part_Number 'SW1_1-2_3-4'
+PRP Part_Type 'Switch'
+PRP Role 'User Interface'
+PRP Role_Details 'Manual boot/configuration button; PDF assigned to GPIO0, but ESP32-C6 boot mode needs datasheet review.'
+PRP Value 'PTS645SL43SMTR92 LFS'
+TOP 0 147.60 -55.99 0.0 N 8 25 3
+TOP 1 155.30 -51.49 0.0 N 6 1 2
+TOP 2 147.60 -51.49 0.0 N 6 2 1
+TOP 3 155.30 -55.99 0.0 N 8 26 4
+#
+# CMP 16
+CMP 16 132.25 -48.04 0 N C_LDO_IN _SMD_0805_2012Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '10uF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL21A106KPFNNNE'
+PRP Package 'SMD_0805_2012Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Decoupling'
+PRP Role_Details '10uF input capacitor for AMS1117 per datasheet typical application.'
+PRP Tolerance '%'
+PRP Value '10uF'
+PRP Voltage_Rating '10V'
+TOP 0 131.30 -48.04 0.0 N 2 2 P1
+TOP 1 133.20 -48.04 0.0 N 8 27 P2
+#
+# CMP 17
+CMP 17 38.45 -38.74 0 N C_AC _CAP-TH_L10.0-W5.0-P7.50-D0.6 ;0=2
+PRP Capacitance '100nF'
+PRP Datasheet 'https://www.lcsc.com/datasheet/C914482.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=T1kIXgFeT1NaU1RXQFBbUlUHT1cKU1NXFVBeX1VSTlAxVlNRTlhaVlBTTlNcUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D'
+PRP Datasheet_URL ''
+PRP Description 'The X2-104K-275VAC is an X2-class safety film capacitor commonly used for EMI/RFI suppression across AC mains lines in power supplies, appliances, chargers, and industrial equipment. It is designed to safely operate directly across line-to-neutral AC connections and withstand voltage surges and transients on the mains.
+
+Key Features
+Capacitance: 100nF (0.1µF / 104 code)
+Rated Voltage: 275VAC
+Safety Class: X2 suppression capacitor
+Tolerance: ±10% (“K” tolerance code)
+Operating Temperature: -40°C to +110°C
+Through-hole radial package
+Self-healing polypropylene film construction
+High surge and impulse voltage capability
+Flame-retardant and safety-certified design
+Suitable for EMI noise suppression across AC mains
+Typical Applications
+AC line filtering
+SMPS input filtering
+Appliance EMI suppression
+Motor noise suppression
+Snubber and interference suppression circuits
+Across-the-line mains applications
+Part Marking Breakdown
+X2 → Safety capacitor class for across-the-line AC applications
+104 → 100nF capacitance code
+K → ±10% tolerance
+275VAC → Rated continuous AC voltage'
+PRP Designator_Prefix 'C'
+PRP JLCPCB_Part_Class 'Extended Part'
+PRP LCSC_Part_Number 'C914482'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'NDF(达孚)'
+PRP Manufacturer_Part_Number 'X2-104K-275VAC'
+PRP Package_or_Case_Code 'CAP-TH_L10.0-W5.0-P7.50-D0.6'
+PRP Part_Type 'Suppression Capacitors'
+PRP Role 'Power Filtering'
+PRP Role_Details '100nF 275VAC X2 safety capacitor across line and neutral per HLK-PM01 reference input circuit.'
+PRP Value '100nF'
+TOP 0 42.20 -38.74 0.0 N 5 3 2
+TOP 1 34.70 -38.74 0.0 N 3 2 1
+#
+# CMP 18
+CMP 18 162.45 -57.24 0 N LED1 _LTST-C170KGKT ;0=1
+PRP Datasheet 'https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.pdf'
+PRP Datasheet_URL ''
+PRP Description 'Green 571nm LED Indication - Discrete 2V 0805 (2012 Metric) #CommonPartsLibrary #Optoelectronics #LEDIndication-Discrete #Green #SMD #LTST-C170'
+PRP Designator_Prefix 'LED'
+PRP Forward_Voltage '2V'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'Lite-On Inc.'
+PRP Manufacturer_Part_Number 'LTST-C170KGKT'
+PRP Part_Type 'LED'
+PRP Role 'Indicator'
+PRP Role_Details 'Green 0805 LED indicates 3.3V rail present through 1k current-limit resistor.'
+PRP Value 'LTST-C170KGKT'
+TOP 0 161.55 -57.24 0.0 N 9 1 K
+TOP 1 163.35 -57.24 0.0 N 1 5 A
+#
+# CMP 19
+CMP 19 158.95 -52.54 0 N R_CC1 _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-075K1L'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '5.1kΩ'
+PRP Role 'Pull Up / Down'
+PRP Role_Details '5.1k USB-C CC1 sink pull-down.'
+PRP Tolerance '1%'
+PRP Value '5.1kΩ'
+PRP Voltage_Rating 'V'
+TOP 0 159.46 -52.54 0.0 N 8 28 P2
+TOP 1 158.44 -52.54 0.0 N 14 1 P1
+#
+# CMP 20
+CMP 20 144.95 -51.74 0 N R_BOOT _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-0710KL'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '0.01MΩ'
+PRP Role 'Pull Up / Down'
+PRP Role_Details '10k pull-up for the PDF boot/config button signal.'
+PRP Tolerance '1%'
+PRP Value '0.01MΩ'
+PRP Voltage_Rating 'V'
+TOP 0 145.46 -51.74 0.0 N 6 3 P2
+TOP 1 144.44 -51.74 0.0 N 1 6 P1
+#
+# CMP 21
+CMP 21 20.45 -105.74 0 N F1 _178.7017.0001 ;0=2
+PRP Datasheet 'https://www.littelfuse.com/assetdocs/ato-fkh-datasheet?assetguid=52ab370f-f59e-4f6c-87fb-d18075289d4c'
+PRP Datasheet_URL ''
+PRP Description 'Fuse Holder 80V 1 Circuit Blade Through Hole
+
+General Description
+
+The 178.7017.0001 is a PCB-mounted fuse holder designed for cartridge fuses, typically used in power input protection circuits. It provides a secure and reliable method for mounting and replacing fuses in electronic assemblies. This component is commonly used in industrial equipment, power supplies, and consumer electronics where overcurrent protection is required.
+
+Key Features
+Designed for standard cartridge fuses (commonly 5x20 mm format)
+Through-hole PCB mounting for secure mechanical stability
+Reliable electrical contact with low resistance
+Easy fuse replacement and maintenance
+High-temperature resistant housing material
+Suitable for mains and low-voltage applications
+Mechanical Characteristics
+Mounting Type: Through-Hole (THT)
+Fuse Size Compatibility: 5 mm x 20 mm
+Orientation: Vertical PCB mount
+Housing Material: Thermoplastic (UL94 V-0 rated)
+Pin Configuration: 2-pin
+Electrical Characteristics
+Rated Current: Up to 10 A (depending on fuse used)
+Rated Voltage: Up to 250 VAC
+Contact Resistance: Low contact resistance for efficient conduction
+Insulation Resistance: High insulation resistance
+Environmental Characteristics
+Operating Temperature Range: -40°C to +85°C (typical)
+Storage Temperature Range: -40°C to +85°C
+Flame Rating: UL94 V-0 compliant
+Applications
+Power supply units
+Industrial control systems
+Consumer electronics
+Battery chargers
+AC mains protection circuits
+Compliance & Standards
+RoHS compliant
+UL recognized materials (depending on manufacturer variant)
+Notes
+Ensure compatibility with selected fuse rating and type
+Observe proper PCB layout spacing for high-voltage applications
+Follow safety standards when used in mains-powered circuits
+
+#commonpartslibrary
+#circuitprotection
+#fuseholder'
+PRP Designator_Prefix 'U'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'Littelfuse'
+PRP Manufacturer_Part_Number '178.7017.0001'
+PRP Part_Type 'Circuit Protection Devices'
+PRP Role 'Protection'
+PRP Role_Details 'Fuse holder; populate with HLK-PM01 datasheet-recommended 1A/250VAC slow-blow fuse.'
+PRP Value '178.7017.0001'
+TOP 0 20.45 -105.74 0.0 N 4 1 1
+TOP 1 32.45 -105.74 0.0 N 3 3 2
+#
+# CMP 22
+CMP 22 146.45 -30.94 0 N R_UART_BOT _SMD_0402_1005Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed resistor ideal for rapid circuit topology development. Its footprint automatically adapts based on the selected package case code—supporting 0402, 0603, 0805, 1203, and many other standard SMD packages, as well as axial horizontal and vertical configurations.
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard resistor values:
+1.0 ohm, 10 ohm, 100 ohm, 1.0k ohm, 10k ohm, 100k ohm, 1.0M ohm
+1.1 ohm, 11 ohm, 110 ohm, 1.1k ohm, 11k ohm, 110k ohm, 1.1M ohm
+1.2 ohm, 12 ohm, 120 ohm, 1.2k ohm, 12k ohm, 120k ohm, 1.2M ohm
+1.3 ohm, 13 ohm, 130 ohm, 1.3k ohm, 13k ohm, 130k ohm, 1.3M ohm
+1.5 ohm, 15 ohm, 150 ohm, 1.5k ohm, 15k ohm, 150k ohm, 1.5M ohm
+1.6 ohm, 16 ohm, 160 ohm, 1.6k ohm, 16k ohm, 160k ohm, 1.6M ohm
+1.8 ohm, 18 ohm, 180 ohm, 1.8K ohm, 18k ohm, 180k ohm, 1.8M ohm
+2.0 ohm, 20 ohm, 200 ohm, 2.0k ohm, 20k ohm, 200k ohm, 2.0M ohm
+2.2 ohm, 22 ohm, 220 ohm, 2.2k ohm, 22k ohm, 220k ohm, 2.2M ohm
+2.4 ohm, 24 ohm, 240 ohm, 2.4k ohm, 24k ohm, 240k ohm, 2.4M ohm
+2.7 ohm, 27 ohm, 270 ohm, 2.7k ohm, 27k ohm, 270k ohm, 2.7M ohm
+3.0 ohm, 30 ohm, 300 ohm, 3.0K ohm, 30K ohm, 300K ohm, 3.0M ohm
+3.3 ohm, 33 ohm, 330 ohm, 3.3k ohm, 33k ohm, 330k ohm, 3.3M ohm
+3.6 ohm, 36 ohm, 360 ohm, 3.6k ohm, 36k ohm, 360k ohm, 3.6M ohm
+3.9 ohm, 39 ohm, 390 ohm, 3.9k ohm, 39k ohm, 390k ohm, 3.9M ohm
+4.3 ohm, 43 ohm, 430 ohm, 4.3k ohm, 43K ohm, 430K ohm, 4.3M ohm
+4.7 ohm, 47 ohm, 470 ohm, 4.7k ohm, 47k ohm, 470k ohm, 4.7M ohm
+5.1 ohm, 51 ohm, 510 ohm, 5.1k ohm, 51k ohm, 510k ohm, 5.1M ohm
+5.6 ohm, 56 ohm, 560 ohm, 5.6k ohm, 56k ohm, 560k ohm, 5.6M ohm
+6.2 ohm, 62 ohm, 620 ohm, 6.2k ohm, 62K ohm, 620K ohm, 6.2M ohm
+6.8 ohm, 68 ohm, 680 ohm, 6.8k ohm, 68k ohm, 680k ohm, 6.8M ohm
+7.5 ohm, 75 ohm, 750 ohm, 7.5k ohm, 75k ohm, 750k ohm, 7.5M ohm
+8.2 ohm, 82 ohm, 820 ohm, 8.2k ohm, 82k ohm, 820k ohm, 8.2M ohm
+9.1 ohm, 91 ohm, 910 ohm, 9.1k ohm, 91k ohm, 910k ohm, 9.1M ohm
+
+#generics #CommonPartsLibrary'
+PRP Designator_Prefix 'R'
+PRP Manufacturer_Name 'YAGEO'
+PRP Manufacturer_Part_Number 'RC0402FR-072KL'
+PRP Package 'SMD_0402_1005Metric'
+PRP Part_Type 'Resistor'
+PRP Resistance '2kΩ'
+PRP Role 'Voltage Division'
+PRP Role_Details 'Bottom resistor of conservative divider from LD2410C UART TX to ESP32 RX.'
+PRP Tolerance '1%'
+PRP Value '2kΩ'
+PRP Voltage_Rating 'V'
+TOP 0 146.96 -30.94 0.0 N 8 29 P2
+TOP 1 145.94 -30.94 0.0 N 12 2 P1
+#
+# CMP 23
+CMP 23 133.45 -27.74 0 N U_RADAR _HLK-LD2410C-P ;0=2
+PRP Datasheet 'https://www.lcsc.com/datasheet/C19723500.pdf'
+PRP Datasheet_URL ''
+PRP Description 'SMD,22x16mm Sensor Evaluation Boards ROHS #Module #part #Sensor-board'
+PRP Designator_Prefix 'U'
+PRP LCSC_Part_Number 'C19723500'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'HI-LINK'
+PRP Manufacturer_Part_Number 'HLK-LD2410C-P'
+PRP Part_Type 'Module'
+PRP Role 'Presence Sensor'
+PRP Role_Details '5V-powered mmWave presence sensor with UART at 256000 baud and 3.3V OUT presence signal.'
+PRP Value 'HLK-LD2410C-P'
+TOP 0 138.53 -27.74 0.0 N 2 3 VCC
+TOP 1 130.91 -27.74 0.0 N 11 1 RXD
+TOP 2 135.99 -27.74 0.0 N 8 30 GND
+TOP 3 133.45 -27.74 0.0 N 10 1 OUT
+TOP 4 128.37 -27.74 0.0 N 13 1 TXD
+#
+# CMP 24
+CMP 24 138.45 -45.74 0 N U_LDO _AMS1117-3.3 ;0=1
+PRP Datasheet 'http://www.advanced-monolithic.com/pdf/ds1117.pdf'
+PRP Datasheet_URL ''
+PRP Description '1A 8mA 1.3V@800mA Fixed 3.3V~3.3V Positive 1 18V SOT-223 Linear Voltage Regulators (LDO) ROHS #CommonPartsLibrary #IntegratedCircuit #PowerManagement #LinearRegulator #VoltageRegulator '
+PRP Designator_Prefix 'U'
+PRP License 'https://creativecommons.org/licenses/by/4.0/'
+PRP Manufacturer_Name 'AMS '
+PRP Manufacturer_Part_Number 'AMS1117-3.3'
+PRP Part_Type 'Integrated Circuit'
+PRP Role 'Power Conversion'
+PRP Role_Details 'Generates the 3.3V rail from the HLK-PM01 5V rail; requires 10uF input and 22uF output capacitors.'
+PRP Symbol_Style 'Parametric'
+PRP Value 'AMS1117-3.3'
+TOP 0 135.30 -45.74 0.0 N 1 7 VOUT
+TOP 1 135.30 -48.04 0.0 N 2 4 VIN
+TOP 2 135.30 -43.44 0.0 N 8 31 GND
+TOP 3 141.60 -45.74 0.0 N 1 8 TAB(VOUT)
+#
+# CMP 25
+CMP 25 128.55 -51.94 0 N C_5V_BULK _SMD_1206_3216Metric ;0=1
+PRP Allow_Substitutes 'Yes'
+PRP Capacitance '100uF'
+PRP Datasheet ''
+PRP Datasheet_URL ''
+PRP Description 'A generic fixed capacitor ideal for rapid circuit topology development. You can choose between polarized and non-polarized types, its symbol and the footprint will automatically adapt based on your selection. Supported options include standard SMD sizes for ceramic capacitors (e.g., 0402, 0603, 0805), SMD sizes for aluminum electrolytic capacitors, and through-hole footprints for polarized capacitors. 
+
+Save precious design time by seamlessly add more information to this part (value, footprint, etc.) as it becomes available.
+
+Standard capacitor values: 1.0pF, 10pF, 100pF, 1000pF, 0.01uF, 0.1uF, 1.0uF, 10uF, 100uF, 1000uF, 10000uF
+1.1pF, 11pF, 110pF, 1100pF
+1.2pF, 12pF, 120pF, 1200pF
+1.3pF, 13pF, 130pF, 1300pF
+1.5pF, 15pF, 150pF, 1500pF, 0.015uF, 0.15uF, 1.5uF, 15uF, 150uF, 1500uF
+1.6pF, 16pF, 160pF, 1600pF
+1.8pF, 18pF, 180pF, 1800pF
+2.0pF, 20pF, 200pF, 2000pF
+2.2pF, 22pF, 220pF, 2200pF, 0.022uF, 0.22uF, 2.2uF, 22uF, 220uF, 2200uF
+2.4pF, 24pF, 240pF, 2400pF
+2.7pF, 27pF, 270pF, 2700pF
+3.0pF, 30pF, 300pF, 3000pF
+3.3pF, 33pF, 330pF, 3300pF, 0.033uF, 0.33uF, 3.3uF, 33uF, 330uF, 3300uF
+3.6pF, 36pF, 360pF, 3600pF
+3.9pF, 39pF, 390pF, 3900pF
+4.3pF, 43pF, 430pF, 4300pF
+4.7pF, 47pF, 470pF, 4700pF, 0.047uF, 0.47uF, 4.7uF, 47uF, 470uF, 4700uF
+5.1pF, 51pF, 510pF, 5100pF
+5.6pF, 56pF, 560pF, 5600pF
+6.2pF, 62pF, 620pF, 6200pF
+6.8pF, 68pF, 680pF, 6800pF, 0.068uF, 0.68uF, 6.8uF, 68uF, 680uF, 6800uF
+7.5pF, 75pF, 750pF, 7500pF
+8.2pF, 82pF, 820pF, 8200pF
+9.1pF, 91pF, 910pF, 9100pF #generics #CommonPartsLibrary'
+PRP Designator_Prefix 'C'
+PRP Manufacturer_Name 'Samsung Electro-Mechanics'
+PRP Manufacturer_Part_Number 'CL31A107MQHNNNE'
+PRP Package 'SMD_1206_3216Metric'
+PRP Part_Type 'Non-Polarized Capacitor'
+PRP Role 'Bulk'
+PRP Role_Details '5V rail bulk capacitor at HLK-PM01 output; datasheet recommends 100-220uF electrolytic for ripple reduction.'
+PRP Tolerance '%'
+PRP Value '100uF'
+PRP Voltage_Rating '10V'
+TOP 0 127.07 -51.94 0.0 N 2 5 P1
+TOP 1 130.03 -51.94 0.0 N 8 32 P2
+#

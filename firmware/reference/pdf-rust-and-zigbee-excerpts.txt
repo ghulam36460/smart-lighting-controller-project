@@ -1,0 +1,523 @@
+  7. Complete Firmware Code
+7.1 Project Structure & Cargo.toml (Embedded Rust)
+The production firmware uses Embedded Rust with the esp-idf-hal Hardware Abstraction Layer. This
+compiles to native RISC-V machine code targeting the ESP32-C6 without a general-purpose operating
+system (FreeRTOS is used internally by the ESP-IDF layer).
+
+
+  // ─── Project Directory Structure ───
+smart-lighting/
+├── Cargo.toml            # Rust dependencies and build config
+├── build.rs              # Build script (embuild)
+├── sdkconfig.defaults    # ESP-IDF menuconfig defaults
+├── src/
+│   ├── main.rs           # Entry point — initialises all subsystems
+│   ├── wifi_manager.rs # WiFi connection + mDNS + reconnection
+│   ├── sensor_reader.rs # HLK-LD2410C UART parser (256000 baud)
+│   ├── http_server.rs    # REST API + React SPA serving
+│   ├── automation.rs     # Presence → light control rules engine
+│   ├── nvs_storage.rs    # NVS config persistence
+│   └── ota_updater.rs    # Over-the-air firmware update
+├── components/
+│   └── zigbee/           # C Zigbee SDK (FFI from Rust)
+│        ├── zigbee_coordinator.c
+│        └── CMakeLists.txt
+└── dashboard/            # React SPA (Vite build → LittleFS flash)
+    ├── src/
+    │    ├── App.tsx
+    │    └── api.ts       # REST API client
+    ├── package.json
+    └── vite.config.ts
+
+
+
+
+  // ─── Cargo.toml — All Dependencies ───
+[package]
+name    = "smart-lighting"
+version = "1.0.0"
+edition = "2021"
+resolver = "2"
+
+[dependencies]
+esp-idf-hal = { version = "0.43", features = ["std"] }
+esp-idf-svc = { version = "0.48", features = ["std", "experimental"] }
+esp-idf-sys = { version = "0.34", features = ["binstart"] }
+anyhow      = "1.0"
+serde       = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log         = "0.4"
+heapless    = "0.8"
+
+[build-dependencies]
+embuild = "0.31"
+
+[[bin]]
+name = "smart-lighting"
+path = "src/main.rs"
+
+[profile.release]
+opt-level   = "s"        # Optimise for size
+lto         = true
+codegen-units = 1
+
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 19
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+
+
+
+7.2 main.rs — Application Entry Point
+    // ─── src/main.rs ───
+//! Smart Lighting System v1.0 — ESP32-C6 Embedded Rust
+//! WiFi 6 + Zigbee 3.0 + 24GHz mmWave Presence
+#![feature(type_alias_impl_trait)]
+
+use esp_idf_hal::prelude::*;
+use esp_idf_svc::{
+    eventloop::EspSystemEventLoop,
+    nvs::EspDefaultNvsPartition,
+};
+use esp_idf_sys as _; // IDF patches + FreeRTOS bindings
+
+mod wifi_manager;
+mod sensor_reader;
+mod http_server;
+mod automation;
+mod nvs_storage;
+mod ota_updater;
+
+fn main() -> anyhow::Result<()> {
+    // Required: link IDF patches
+    esp_idf_hal::sys::link_patches();
+    esp_idf_svc::log::EspLogger::initialize_default();
+    log::info!("Smart Lighting System v1.0 — Booting...");
+
+     let peripherals = Peripherals::take()?;
+     let sys_loop    = EspSystemEventLoop::take()?;
+     let nvs         = EspDefaultNvsPartition::take()?;
+
+     // Load persisted config (WiFi SSID, password, automation rules)
+     let config = nvs_storage::load_config(&nvs)?;
+
+     // Connect to WiFi (will block until connected or BLE provisioning done)
+     let _wifi = wifi_manager::init(
+         peripherals.modem, sys_loop.clone(), nvs.clone(), &config,
+     )?;
+     log::info!("WiFi connected");
+
+     // Start LD2410C sensor UART reader (spawns background thread)
+     let sensor = sensor_reader::init(
+         peripherals.uart1,
+         peripherals.pins.gpio4, // TX1 → sensor RX
+         peripherals.pins.gpio5, // RX1 ← sensor TX (via 1kΩ/2kΩ divider)
+         peripherals.pins.gpio6, // GPIO OUT from sensor (presence high/low)
+     )?;
+     log::info!("LD2410C sensor started at 256000 baud");
+
+     // Start HTTP server on port 80 (REST API + React SPA from LittleFS)
+     let _server = http_server::start(sensor.clone())?;
+     log::info!("HTTP server running on :80");
+
+     // Init Zigbee coordinator (calls ESP Zigbee SDK C library via FFI)
+     unsafe { zigbee_coordinator_init(); }
+     log::info!("Zigbee coordinator started");
+
+     // Run automation engine — blocks main task forever
+     automation::run(sensor)?;
+
+     unreachable!()
+}
+
+
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 20
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+// FFI declarations for ESP Zigbee C SDK
+extern "C" {
+    fn zigbee_coordinator_init();
+    pub fn zigbee_light_on();
+    pub fn zigbee_light_off();
+    pub fn zigbee_light_dim(level_percent: u8);
+    pub fn zigbee_set_color_temp(mireds: u16);
+}
+
+
+
+
+7.3 sensor_reader.rs — LD2410C UART Protocol Parser
+    // ─── src/sensor_reader.rs ───
+//! HLK-LD2410C binary UART protocol parser
+//! Protocol: 256000 baud, 8N1, binary frames
+//! Frame: [FD FC FB FA][LEN_L LEN_H][DATA...][04 03 02 01]
+
+use esp_idf_hal::{peripheral::Peripheral, uart::{UartConfig, UartDriver}};
+use esp_idf_hal::prelude::*;
+use std::sync::{Arc, Mutex};
+
+#[derive(Debug, Clone, Default)]
+pub struct SensorData {
+    pub presence:            bool,
+    pub moving_target:       bool,
+    pub stationary_target:   bool,
+    pub moving_distance_cm: u16,
+    pub stationary_dist_cm: u16,
+    pub moving_energy:       u8,   // 0–100
+    pub stationary_energy:   u8,   // 0–100
+}
+pub type SharedSensor = Arc<Mutex<SensorData>>;
+
+const FRAME_HDR: [u8;4] = [0xFD, 0xFC, 0xFB, 0xFA];
+const FRAME_FTR: [u8;4] = [0x04, 0x03, 0x02, 0x01];
+
+pub fn init(
+    uart: impl Peripheral<P = esp_idf_hal::uart::UART1> + 'static,
+    tx:   impl Peripheral<P = impl esp_idf_hal::gpio::OutputPin> + 'static,
+    rx:   impl Peripheral<P = impl esp_idf_hal::gpio::InputPin> + 'static,
+    _out: impl Peripheral<P = impl esp_idf_hal::gpio::InputPin> + 'static,
+) -> anyhow::Result<SharedSensor> {
+    // Configure UART1 at 256000 baud (NON-STANDARD — LD2410C specific)
+    let cfg = UartConfig::default().baudrate(Hertz(256_000));
+    let driver = UartDriver::new(
+        uart, tx, rx,
+        Option::<esp_idf_hal::gpio::AnyOutputPin>::None,
+        Option::<esp_idf_hal::gpio::AnyOutputPin>::None,
+        &cfg,
+    )?;
+
+     let shared = Arc::new(Mutex::new(SensorData::default()));
+     let shared_clone = shared.clone();
+
+     // Spawn background reader thread
+     std::thread::Builder::new()
+         .stack_size(4096)
+         .spawn(move || reader_loop(driver, shared_clone))?;
+
+     Ok(shared)
+}
+
+fn reader_loop(uart: UartDriver<'static>, shared: SharedSensor) {
+    let mut raw_buf = vec![0u8; 128];
+
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 21
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+     let mut frame_buf: Vec<u8> = Vec::new();
+
+     loop {
+         match uart.read(&mut raw_buf, 20) {
+             Ok(n) if n > 0 => {
+                 frame_buf.extend_from_slice(&raw_buf[..n]);
+                 while let Some(frame) = extract_frame(&mut frame_buf) {
+                     if let Ok(data) = parse_data_frame(&frame) {
+                         *shared.lock().unwrap() = data;
+                     }
+                 }
+             }
+             _ => std::thread::sleep(std::time::Duration::from_millis(5)),
+         }
+     }
+}
+
+fn extract_frame(buf: &mut Vec<u8>) -> Option<Vec<u8>> {
+    // Find header
+    let hpos = buf.windows(4).position(|w| w == FRAME_HDR)?;
+    if hpos > 0 { buf.drain(..hpos); } // Discard garbage bytes
+    if buf.len() < 8 { return None; }    // Need at least header + len + footer
+    let data_len = u16::from_le_bytes([buf[4], buf[5]]) as usize;
+    let total = 4 + 2 + data_len + 4;    // HDR + LEN + DATA + FTR
+    if buf.len() < total { return None; }
+    if &buf[4+2+data_len..total] != FRAME_FTR {
+        buf.drain(..1); return None;       // Bad footer — resync
+    }
+    let frame = buf[..total].to_vec();
+    buf.drain(..total);
+    Some(frame)
+}
+
+fn parse_data_frame(frame: &[u8]) -> anyhow::Result<SensorData> {
+    // Byte 6=0x02 (reporting data type), bytes 8+ = target data
+    if frame.len() < 14 { anyhow::bail!("Frame too short: {} bytes", frame.len()); }
+    let target_state       = frame[8];
+    let moving_dist_cm     = u16::from_le_bytes([frame[9], frame[10]]);
+    let moving_energy      = frame[11];
+    let stationary_dist_cm = u16::from_le_bytes([frame[12], frame[13]]);
+    let stationary_energy = if frame.len() > 14 { frame[14] } else { 0 };
+    Ok(SensorData {
+        presence:           target_state != 0,
+        moving_target:      target_state == 1 || target_state == 3,
+        stationary_target: target_state == 2 || target_state == 3,
+        moving_dist_cm,     moving_energy,
+        stationary_dist_cm, stationary_energy,
+    })
+}
+
+
+
+
+7.4 http_server.rs — REST API & React SPA
+    // ─── src/http_server.rs ───
+//! Embedded HTTP server — serves React SPA from LittleFS and REST API
+
+use esp_idf_svc::http::server::EspHttpServer;
+use serde_json::json;
+use crate::sensor_reader::SharedSensor;
+
+static mut LIGHT_ON: bool = false;
+static mut DIM_LEVEL: u8  = 100;
+
+pub fn start(sensor: SharedSensor) -> anyhow::Result<EspHttpServer<'static>> {
+    let mut srv = EspHttpServer::new(&Default::default())?;
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 22
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+
+     // ── GET / — serve React SPA index.html from LittleFS ──────────────
+     srv.fn_handler("/", esp_idf_svc::http::Method::Get, |req| {
+          let html = std::fs::read_to_string("/spiffs/index.html")
+              .unwrap_or_else(|_| "<h1>Smart Light Dashboard</h1>".into());
+          req.into_ok_response()?.write_all(html.as_bytes())?;
+          Ok(())
+     })?;
+
+     // ── GET /api/status — sensor + light state JSON ────────────────────
+     let s2 = sensor.clone();
+     srv.fn_handler("/api/status", esp_idf_svc::http::Method::Get, move |req| {
+          let d = s2.lock().unwrap();
+          let body = json!({
+              "presence":            d.presence,
+              "moving":              d.moving_target,
+              "stationary":          d.stationary_target,
+              "moving_dist_cm":      d.moving_dist_cm,
+              "stationary_dist_cm": d.stationary_dist_cm,
+              "moving_energy":       d.moving_energy,
+              "stationary_energy":   d.stationary_energy,
+              "light_on": unsafe { LIGHT_ON },
+              "dim_level": unsafe { DIM_LEVEL },
+          }).to_string();
+          let mut r = req.into_ok_response()?;
+          r.write_all(body.as_bytes())?;
+          Ok(())
+     })?;
+
+     // ── POST /api/control — control light via JSON ─────────────────────
+     srv.fn_handler("/api/control",esp_idf_svc::http::Method::Post,|mut req| {
+          let mut buf = vec![0u8; 256];
+          let n = req.read(&mut buf).unwrap_or(0);
+          if let Ok(cmd) = serde_json::from_slice::<serde_json::Value>(&buf[..n]) {
+              if let Some(on) = cmd["on"].as_bool() {
+                  unsafe {
+                      LIGHT_ON = on;
+                      if on { crate::zigbee_light_on(); }
+                      else { crate::zigbee_light_off(); }
+                  }
+              }
+              if let Some(dim) = cmd["dim"].as_u64() {
+                  let lvl = dim.min(100) as u8;
+                  unsafe { LIGHT_ON = true; DIM_LEVEL = lvl;
+                           crate::zigbee_light_dim(lvl); }
+              }
+          }
+          req.into_ok_response()?.write_all(b"{\"ok\":true}")?;
+          Ok(())
+     })?;
+
+     // ── Static assets from LittleFS (CSS, JS bundles) ─────────────────
+     srv.fn_handler("/assets/*",esp_idf_svc::http::Method::Get,|req| {
+          let uri = req.uri().to_string();
+          let path = format!("/spiffs{}", uri);
+          match std::fs::read(&path) {
+              Ok(data) => {
+                  let mut r = req.into_ok_response()?;
+                  r.write_all(&data)?;
+              }
+              Err(_) => { req.into_response(404,Some("Not found"),&[])?.write_all(b"404")?; }
+          }
+          Ok(())
+     })?;
+
+     Ok(srv)
+}
+
+
+
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 23
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+
+
+
+7.5 automation.rs — Presence → Light State Machine
+    // ─── src/automation.rs ───
+//! Automation engine: presence triggers → Zigbee light control
+//! State machine: IDLE → PRESENT → TIMEOUT → OFF
+
+use crate::sensor_reader::SharedSensor;
+use std::time::{Duration, Instant};
+
+#[derive(Debug, Clone, Copy, PartialEq)]
+enum State { RoomEmpty, RoomOccupied, TimingOut }
+
+pub fn run(sensor: SharedSensor) -> anyhow::Result<()> {
+    let timeout   = Duration::from_secs(30); // Off after 30s no presence
+    let mut state = State::RoomEmpty;
+    let mut last_presence = Instant::now();
+
+     log::info!("Automation engine running. Timeout: {:?}", timeout);
+
+     loop {
+         let presence = sensor.lock().unwrap().presence;
+         let now      = Instant::now();
+
+          state = match state {
+              State::RoomEmpty => {
+                  if presence {
+                      log::info!("[AUTO] Presence detected → LIGHT ON");
+                      unsafe { crate::zigbee_light_on(); }
+                      last_presence = now;
+                      State::RoomOccupied
+                  } else {
+                      State::RoomEmpty
+                  }
+              }
+              State::RoomOccupied => {
+                  if presence {
+                      last_presence = now;
+                      State::RoomOccupied
+                  } else {
+                      log::info!("[AUTO] Presence gone — starting timeout");
+                      State::TimingOut
+                  }
+              }
+              State::TimingOut => {
+                  if presence {
+                      log::info!("[AUTO] Presence returned — resetting timeout");
+                      last_presence = now;
+                      State::RoomOccupied
+                  } else if now.duration_since(last_presence) >= timeout {
+                      log::info!("[AUTO] Timeout reached — LIGHT OFF");
+                      unsafe { crate::zigbee_light_off(); }
+                      State::RoomEmpty
+                  } else {
+                      let remaining = timeout - now.duration_since(last_presence);
+                      log::debug!("[AUTO] Timing out in {:?}", remaining);
+                      State::TimingOut
+                  }
+              }
+          };
+
+          std::thread::sleep(Duration::from_millis(500));
+     }
+}
+
+
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 24
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+
+
+
+7.6 zigbee_coordinator.c — ESP Zigbee SDK (C → called from Rust via FFI)
+    // ─── components/zigbee/zigbee_coordinator.c ───
+// ESP Zigbee SDK - Coordinator init + light control
+// Called from Rust via FFI: extern "C" { fn zigbee_coordinator_init(); }
+#include "esp_zigbee_core.h"
+#include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+
+#define TAG                 "ZB_COORD"
+#define LIGHT_SHORT         0x0001         // Xiaomi light Zigbee short address (after join)
+#define LIGHT_EP            11             // Xiaomi D40/D20 endpoint
+#define SRC_EP              1              // Our coordinator endpoint
+
+static void zigbee_task(void *pv) { esp_zb_stack_main_loop(); }
+
+void esp_zb_app_signal_handler(esp_zb_app_signal_t *sig) {
+    uint32_t *p = sig->p_app_signal;
+    esp_err_t err = sig->esp_err_status;
+
+     switch ((esp_zb_app_signal_type_t)*p) {
+     case ESP_ZB_ZDO_SIGNAL_SKIP_STARTUP:
+         esp_zb_bdb_start_top_level_commissioning(
+             ESP_ZB_BDB_MODE_NETWORK_FORMATION);
+         break;
+
+     case ESP_ZB_BDB_SIGNAL_FORMATION:
+         if (err == ESP_OK) {
+             ESP_LOGI(TAG, "Zigbee network formed");
+             esp_zb_bdb_start_top_level_commissioning(
+                  ESP_ZB_BDB_MODE_NETWORK_STEERING);
+         } else {
+             ESP_LOGE(TAG, "Network formation failed: %s", esp_err_to_name(err));
+         }
+         break;
+
+     case ESP_ZB_BDB_SIGNAL_STEERING:
+         ESP_LOGI(TAG, "Steering done. Waiting for Xiaomi light to join.");
+         break;
+
+     case ESP_ZB_ZDO_SIGNAL_DEVICE_ANNCE:
+         ESP_LOGI(TAG, "New Zigbee device joined the network!");
+         break;
+     default: break;
+     }
+}
+
+void zigbee_coordinator_init(void) {
+    esp_zb_cfg_t cfg = ESP_ZB_ZC_CONFIG();
+    esp_zb_init(&cfg);
+    esp_zb_set_primary_network_channel_set(ESP_ZB_PRIMARY_CHANNEL_MASK);
+    ESP_ERROR_CHECK(esp_zb_start(false));
+    xTaskCreate(zigbee_task, "zigbee", 4096, NULL, 5, NULL);
+    ESP_LOGI(TAG, "Zigbee coordinator initialised");
+}
+
+void zigbee_light_on(void) {
+    esp_zb_zcl_on_off_cmd_req_t r = {
+        .zcl_basic_cmd = { .dst_addr_u.addr_short = LIGHT_SHORT,
+                           .dst_endpoint = LIGHT_EP, .src_endpoint = SRC_EP },
+        .address_mode = ESP_ZB_APS_ADDR_MODE_16_ENDP_PRESENT,
+        .on_off_cmd_id = ESP_ZB_ZCL_CMD_ON_OFF_ON_ID,
+    };
+
+CONFIDENTIAL — ENGINEERING USE ONLY | Page 25
+Smart Lighting System — Complete PCB Design & Engineering Report | ESP32-C6 + Zigbee 3.0 | May 2026
+
+     esp_zb_zcl_on_off_cmd_req(&r);
+     ESP_LOGI(TAG, "Zigbee → LIGHT ON");
+}
+
+void zigbee_light_off(void) {
+    esp_zb_zcl_on_off_cmd_req_t r = {
+        .zcl_basic_cmd = { .dst_addr_u.addr_short = LIGHT_SHORT,
+                           .dst_endpoint = LIGHT_EP, .src_endpoint = SRC_EP },
+        .address_mode = ESP_ZB_APS_ADDR_MODE_16_ENDP_PRESENT,
+        .on_off_cmd_id = ESP_ZB_ZCL_CMD_ON_OFF_OFF_ID,
+    };
+    esp_zb_zcl_on_off_cmd_req(&r);
+    ESP_LOGI(TAG, "Zigbee → LIGHT OFF");
+}
+
+void zigbee_light_dim(uint8_t level_percent) {
+    uint8_t level_254 = (uint16_t)level_percent * 254 / 100;
+    esp_zb_zcl_move_to_level_cmd_req_t r = {
+        .zcl_basic_cmd = { .dst_addr_u.addr_short = LIGHT_SHORT,
+                           .dst_endpoint = LIGHT_EP, .src_endpoint = SRC_EP },
+        .address_mode   = ESP_ZB_APS_ADDR_MODE_16_ENDP_PRESENT,
+        .level          = level_254,
+        .transition_time= 10, // 1 second (units: 1/10th second)
+    };
+    esp_zb_zcl_level_move_to_level_cmd_req(&r);
+    ESP_LOGI(TAG, "Zigbee → DIM %d%% (raw=%d)", level_percent, level_254);
+}
+
+
+
+
