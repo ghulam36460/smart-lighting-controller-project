@@ -2,6 +2,8 @@
 
 This repository contains the firmware starter, PCB design sources, manufacturing data, and engineering notes for an ESP32-C6 smart lighting controller with an HLK-LD2410C mmWave presence sensor.
 
+**Readiness: prototype only; not ready to manufacture or connect to mains.** See the [production readiness report](docs/production-readiness.md) for verified and outstanding work.
+
 ## Project contents
 
 | Folder | Contents |
@@ -18,7 +20,7 @@ The documents under `hardware/flux-export/assets/documents/` are identical copie
 
 ## Firmware quick start
 
-Use ESP-IDF v5.3.2 with the ESP32-C6 tools. From the repository root:
+Use the current stable ESP-IDF v6.1.1 with the ESP32-C6 tools. From the repository root:
 
 ```sh
 cd firmware
@@ -28,7 +30,7 @@ idf.py build
 idf.py -p PORT flash monitor
 ```
 
-See [`docs/firmware-starter.md`](docs/firmware-starter.md) for the pin map, configuration, behavior, and parser test instructions. The current firmware sends desired light state to a configurable local HTTP endpoint; it does not implement native Zigbee control.
+See [`firmware/README.md`](firmware/README.md) for setup, secure network configuration, and tests. The firmware sends desired light state to an HTTPS webhook and does not implement native Zigbee control.
 
 ## Hardware safety and status
 

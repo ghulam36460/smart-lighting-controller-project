@@ -5,7 +5,10 @@ config LIGHT_WIFI_SSID
 config LIGHT_WIFI_PASSWORD
     string "Wi-Fi password"
     default ""
+config LIGHT_STATUS_TOKEN
+    string "Status API bearer token (16-64 characters)"
+    default ""
 config LIGHT_WEBHOOK
-    string "Trusted LAN HTTP webhook URL (empty disables delivery)"
+    string "HTTPS webhook URL (empty disables delivery)"
     default ""
 endmenu
